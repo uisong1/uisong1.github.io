@@ -7861,12 +7861,12 @@ a.anchor-link {
 <p><strong>이 튜토리얼에서 하는 것</strong></p>
 <ul>
 <li>공개 API로 데이터를 모으고 SQLite에 저장 (YouTube Data API, pandas, SQLite)</li>
-<li>크기가 다른 채널끼리 공정하게 비교 -&gt; 채널·연도 기준 상대 조회수</li>
-<li>한국어 텍스트 다루기 -&gt; 형태소 분석(Kiwi), 채널별 불용어</li>
-<li>데이터가 서로 독립이 아닐 때의 가설검정 -&gt; 클러스터 표준오차, 순열검정</li>
-<li>"주제 때문 아닐까?"를 데이터로 따져 보기 -&gt; Double ML</li>
-<li>분석 방법을 바꿔도 결론이 같은지 확인 -&gt; 명세 곡선</li>
-<li>처음 보는 채널에도 통하는지 보는 머신러닝 검증 -&gt; GroupKFold</li>
+<li>크기가 다른 채널끼리 공정하게 비교 -&#8288;&gt; 채널·연도 기준 상대 조회수</li>
+<li>한국어 텍스트 다루기 -&#8288;&gt; 형태소 분석(Kiwi), 채널별 불용어</li>
+<li>데이터가 서로 독립이 아닐 때의 가설검정 -&#8288;&gt; 클러스터 표준오차, 순열검정</li>
+<li>"주제 때문 아닐까?"를 데이터로 따져 보기 -&#8288;&gt; Double ML</li>
+<li>분석 방법을 바꿔도 결론이 같은지 확인 -&#8288;&gt; 명세 곡선</li>
+<li>처음 보는 채널에도 통하는지 보는 머신러닝 검증 -&#8288;&gt; GroupKFold</li>
 </ul>
 <p>읽는 데 약 25분 걸린다. 코드를 건너뛰고 글과 그림만 읽어도 흐름은 따라갈 수 있게 썼다.</p>
 <p><strong>목차</strong></p>
@@ -7895,18 +7895,18 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="%EC%99%9C-%EC%9D%B4-%EC%A3%BC%EC%A0%9C%EC%9D%B8%EA%B0%80">왜 이 주제인가<a class="anchor-link" href="#%EC%99%9C-%EC%9D%B4-%EC%A3%BC%EC%A0%9C%EC%9D%B8%EA%B0%80">¶</a></h2><p><strong>일상에서</strong></p>
 <p>유튜브 홈 화면에서 영상을 누를지 말지는 거의 제목과 썸네일만 보고 정한다. 그래서 크리에이터는 "실화?!", "역대급", "😱" 같은 표현을 붙이고, 시청자는 이런 '어그로'에 지쳐 간다. YouTube도 제목·썸네일로 속이는 악의적인 클릭베이트는 <a href="https://support.google.com/youtube/answer/2801973">스팸 정책</a>으로 금지하고 있다.</p>
-<p>그러면 어그로 제목이 정말 조회수를 올려 줄까? -&gt; 크리에이터에게는 수입이, 시청자에게는 시간이 걸린 질문이다.</p>
+<p>그러면 어그로 제목이 정말 조회수를 올려 줄까? -&#8288;&gt; 크리에이터에게는 수입이, 시청자에게는 시간이 걸린 질문이다.</p>
 <p><strong>데이터 사이언스에서</strong></p>
 <p>이 질문에는 데이터 분석에서 자주 만나는 함정 세 가지가 다 들어 있다.</p>
 <ol>
 <li><p>무엇과 비교할까</p>
-<p>구독자 1,000만 채널의 평범한 영상이 30만 채널의 대박 영상보다 조회수가 많다. 조회수를 그대로 비교하면 제목이 아니라 채널 크기를 비교하게 된다. -&gt; 상대 조회수 (2장)</p>
+<p>구독자 1,000만 채널의 평범한 영상이 30만 채널의 대박 영상보다 조회수가 많다. 조회수를 그대로 비교하면 제목이 아니라 채널 크기를 비교하게 된다. -&#8288;&gt; 상대 조회수 (2장)</p>
 </li>
 <li><p>비정형 텍스트</p>
-<p>제목은 표가 아니라 문장이고, 한국어는 조사 때문에 영어용 도구가 잘 맞지 않는다. -&gt; 한국어 형태소 분석 (3장)</p>
+<p>제목은 표가 아니라 문장이고, 한국어는 조사 때문에 영어용 도구가 잘 맞지 않는다. -&#8288;&gt; 한국어 형태소 분석 (3장)</p>
 </li>
 <li><p>평균과 독립성의 함정</p>
-<p>전체 평균에서 보인 효과가 사실은 몇몇 채널 때문일 수 있고, 같은 채널의 영상은 서로 독립이 아니다. -&gt; 채널을 고려한 검정 (5장)</p>
+<p>전체 평균에서 보인 효과가 사실은 몇몇 채널 때문일 수 있고, 같은 채널의 영상은 서로 독립이 아니다. -&#8288;&gt; 채널을 고려한 검정 (5장)</p>
 </li>
 </ol>
 <p>클릭베이트는 연구도 많이 된 주제다. 뉴스 제목의 클릭베이트를 분류한 <a href="https://arxiv.org/abs/1610.09786">Chakraborty 외(2016)</a>, 유튜브 영상의 클릭베이트를 분류한 <a href="https://arxiv.org/abs/2107.12791">Gothankar 외(2021)</a>가 대표적이다. 하지만 이 연구들은 "이 제목이 클릭베이트인가"를 맞히는 데 집중했다. 그래서 이 튜토리얼은 방향을 바꿔서 "어그로 제목이 실제로 조회수에 도움이 되는가"를 한국 유튜브 데이터로 직접 확인해 본다.</p>
@@ -7970,11 +7970,11 @@ a.anchor-link {
 <li>API 라이브러리에서 <strong>YouTube Data API v3</strong>를 사용 설정한다.</li>
 <li>사용자 인증 정보에서 API 키를 만든다.</li>
 <li>노트북과 같은 폴더에 <code>.env</code> 파일을 만들고 <code>YOUTUBE_API_KEY=발급받은키</code> 한 줄을 적는다.</li>
-<li><code>.gitignore</code>에 <code>.env</code>를 넣는다 -&gt; 키가 GitHub에 올라가지 않는다.</li>
+<li><code>.gitignore</code>에 <code>.env</code>를 넣는다 -&#8288;&gt; 키가 GitHub에 올라가지 않는다.</li>
 </ol>
 <p>자세한 방법은 공식 문서 <a href="https://developers.google.com/youtube/v3/getting-started">YouTube Data API 시작하기</a>에 있다.</p>
 <p><strong>API는 한 번만 부른다</strong></p>
-<p>검색 결과와 수집한 영상은 <code>data/</code> 폴더에 CSV로 저장하고, 파일이 있으면 API를 다시 부르지 않게 짰다. -&gt; 수집이 끝난 뒤에는 Restart -&gt; Run All을 해도 같은 결과가 나온다.</p>
+<p>검색 결과와 수집한 영상은 <code>data/</code> 폴더에 CSV로 저장하고, 파일이 있으면 API를 다시 부르지 않게 짰다. -&#8288;&gt; 수집이 끝난 뒤에는 Restart -&#8288;&gt; Run All을 해도 같은 결과가 나온다.</p>
 <p>(이 페이지에는 코드, 집계 결과, 그래프만 올렸다. API 키와 수집한 원본 데이터(<code>data/</code>)는 보안과 YouTube API 정책 때문에 공개하지 않는다.)</p>
 </div>
 </div>
@@ -8072,7 +8072,7 @@ kiwipiepy    0.25.1
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="1.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%86%8C%EC%8A%A4:-YouTube-Data-API-v3">1. 데이터 소스: YouTube Data API v3<a class="anchor-link" href="#1.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%86%8C%EC%8A%A4:-YouTube-Data-API-v3">¶</a></h2><p>유튜브 제목은 정해진 형식이 없는 비정형 텍스트다. 제목과 조회수는 <a href="https://developers.google.com/youtube/v3">YouTube Data API v3</a>로 받았고, 쓴 호출은 네 가지다.</p>
+<h2 id="1.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%86%8C%EC%8A%A4:-YouTube-Data-API-v3">1. 데이터 소스: YouTube Data API v3<a class="anchor-link" href="#1.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%86%8C%EC%8A%A4:-YouTube-Data-API-v3">¶</a></h2><p>유튜브 제목은 정해진 형식이 없는 비정형 텍스트다. 제목과 조회수는 <a href="https://developers.google.com/youtube/v3">YouTube Data API v3</a>로 받았고, 쓴 호출은 네 가지다. 호출은 Lecture 2에서 배운 대로 <code>requests.get</code>으로 보내고 JSON으로 받는다 (0장의 <code>yt()</code> 함수).</p>
 <table>
 <thead>
 <tr>
@@ -8104,12 +8104,12 @@ kiwipiepy    0.25.1
 </tr>
 </tbody>
 </table>
-<p><a href="https://developers.google.com/youtube/v3/determine_quota_cost">할당량</a>은 하루 10,000유닛이고 검색은 하루 100번까지다. 문제는 하루에 수십 개씩 올리는 뉴스 채널이다 -&gt; 영상 목록만 받는 데도 채널당 최대 400유닛이 든다. 그래서 뉴스를 마지막에 받고, 할당량이 끝나면 다음 날 이어서 받도록 짰다.</p>
+<p><a href="https://developers.google.com/youtube/v3/determine_quota_cost">할당량</a>은 하루 10,000유닛이고 검색은 하루 100번까지다. 문제는 하루에 수십 개씩 올리는 뉴스 채널이다 -&#8288;&gt; 영상 목록만 받는 데도 채널당 최대 400유닛이 든다. 그래서 뉴스를 마지막에 받고, 할당량이 끝나면 다음 날 이어서 받도록 짰다.</p>
 <h3 id="1-1.-%EC%B1%84%EB%84%90-48%EA%B0%9C-%EA%B3%A0%EB%A5%B4%EA%B8%B0">1-1. 채널 48개 고르기<a class="anchor-link" href="#1-1.-%EC%B1%84%EB%84%90-48%EA%B0%9C-%EA%B3%A0%EB%A5%B4%EA%B8%B0">¶</a></h3><p>분야마다 채널 12개를 고른다. 후보는 분야별 인기 채널에서 뽑았고, 아래 세 기준을 모두 만족해야 통과다. (검사일 2026년 11월 21일)</p>
 <ol>
 <li>구독자 10만 명 이상</li>
 <li>마지막 업로드가 30일 이내</li>
-<li>최근 영상 50개가 350일 안에 올라옴 -&gt; 대략 주 1회 이상</li>
+<li>최근 영상 50개가 350일 안에 올라옴 -&#8288;&gt; 대략 주 1회 이상</li>
 </ol>
 <p>기준선에 살짝 걸친 채널도 예외 없이 뺐다. 눈으로 골라서 예외를 두면 다른 사람이 같은 목록을 재현할 수 없기 때문이다.</p>
 <p>먼저 후보 이름으로 검색해서 1위 채널을 가져온다.</p>
@@ -8156,7 +8156,7 @@ kiwipiepy    0.25.1
             <span class="p">})</span>
     <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">rows</span><span class="p">)</span>
 
-<span class="c1"># 처음 한 번만 API로 검색하고 CSV로 저장 -&gt; 다음부터는 파일을 읽음</span>
+<span class="c1"># 처음 한 번만 API로 검색하고 CSV로 저장 -&#8288;&gt; 다음부터는 파일을 읽음</span>
 <span class="n">channels</span> <span class="o">=</span> <span class="n">cached</span><span class="p">(</span><span class="s2">"data/channels_raw.csv"</span><span class="p">,</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">search_channels</span><span class="p">(</span><span class="n">candidates</span><span class="p">))</span>
 <span class="n">channels</span><span class="p">[[</span><span class="s2">"분야"</span><span class="p">,</span> <span class="s2">"검색어"</span><span class="p">,</span> <span class="s2">"찾은 채널"</span><span class="p">,</span> <span class="s2">"핸들"</span><span class="p">,</span> <span class="s2">"구독자"</span><span class="p">]]</span>
 </pre></div>
@@ -8593,7 +8593,7 @@ kiwipiepy    0.25.1
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>검색 1위만 가져오기 때문에 검색어와 찾은 채널이 맞는지 눈으로 확인해야 된다. 실제로 더로그 -&gt; 열쓰 10s, 영디비 -&gt; Producer dk처럼 다른 채널이 잡힌 경우가 있었다.</p>
+<p>검색 1위만 가져오기 때문에 검색어와 찾은 채널이 맞는지 눈으로 확인해야 된다. 실제로 더로그 -&#8288;&gt; 열쓰 10s, 영디비 -&#8288;&gt; Producer dk처럼 다른 채널이 잡힌 경우가 있었다.</p>
 <p>이제 각 채널의 최근 영상 50개 날짜를 받아서 세 기준을 검사한다.</p>
 </div>
 </div>
@@ -8748,7 +8748,7 @@ kiwipiepy    0.25.1
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>7개가 기준에서 떨어졌다. 검색으로 다른 채널이 잡힌 것까지 합치면 게임 1개, 테크 4개, 먹방 4개를 바꿔야 한다. -&gt; 대체 후보를 두 번 더 검사했다.</p>
+<p>7개가 기준에서 떨어졌다. 검색으로 다른 채널이 잡힌 것까지 합치면 게임 1개, 테크 4개, 먹방 4개를 바꿔야 한다. -&#8288;&gt; 대체 후보를 두 번 더 검사했다.</p>
 </div>
 </div>
 </div>
@@ -8996,7 +8996,7 @@ kiwipiepy    0.25.1
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>기준은 통과했지만 직접 뺀 채널도 있다.</p>
 <ul>
-<li>검색으로 다른 채널이 잡힘 : 영디비 -&gt; Producer dk, 승우아빠 -&gt; 라이브용 서브 채널(승빠), 딴트공실험실 -&gt; 대신남 말방구실험실</li>
+<li>검색으로 다른 채널이 잡힘 : 영디비 -&#8288;&gt; Producer dk, 승우아빠 -&#8288;&gt; 라이브용 서브 채널(승빠), 딴트공실험실 -&#8288;&gt; 대신남 말방구실험실</li>
 <li>디에디트 : 두 번 검색해도 '디에디트 라이프'만 나왔다. 채널 이름에 '라이프'가 있어서 테크 전문 채널인지 확신할 수 없었고, 테크 전문 채널 2개(고나고, 방구석 리뷰룸)가 이미 통과해서 뺐다.</li>
 </ul>
 <p>세 번의 검사에서 통과한 채널 중 이 5개를 빼면 분야마다 정확히 12개가 남는다.</p>
@@ -9088,11 +9088,11 @@ kiwipiepy    0.25.1
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>뉴스는 방송사 10개와 개인 채널 2개(슈카월드, 14F), 게임은 기업 채널 2개(LCK, 메이플스토리)와 개인 채널 10개다. 테크와 먹방은 기준을 통과한 기업 채널이 없어서 개인 채널만 남았다. (-&gt; 한계)</p>
+<p>뉴스는 방송사 10개와 개인 채널 2개(슈카월드, 14F), 게임은 기업 채널 2개(LCK, 메이플스토리)와 개인 채널 10개다. 테크와 먹방은 기준을 통과한 기업 채널이 없어서 개인 채널만 남았다. (-&#8288;&gt; 한계)</p>
 <h3 id="1-2.-%EC%98%81%EC%83%81-%EC%88%98%EC%A7%91">1-2. 영상 수집<a class="anchor-link" href="#1-2.-%EC%98%81%EC%83%81-%EC%88%98%EC%A7%91">¶</a></h3><p><strong>수집 규칙</strong></p>
 <ul>
 <li>채널마다 2023년 1월 1일 이후 업로드 목록을 받는다.</li>
-<li>업로드 14일 미만 영상은 뺀다 -&gt; 조회수가 아직 쌓이는 중이다.</li>
+<li>업로드 14일 미만 영상은 뺀다 -&#8288;&gt; 조회수가 아직 쌓이는 중이다.</li>
 <li>목록을 시드 42로 섞고, 그 순서대로 영상 정보를 받아 아래 영상을 빼고 최대 400개까지 남긴다. 최근 영상만이 아니라 기간 전체에서 고르게 뽑기 위해서다.<ul>
 <li>3분 이하 영상 : 쇼츠일 가능성이 크다. (API에는 쇼츠 표시가 없다)</li>
 <li>라이브·프리미어 영상, 조회수가 비공개인 영상</li>
@@ -9375,19 +9375,320 @@ dtype: int64</pre>
 </div>
 </div>
 </div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=100aad38">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>영상 ID 중복과 조회수 결측은 없다. 영상이 적은 채널(1분요리 뚝딱이형 등)은 3분 이하 영상을 빼서 그런 것이다. (-&#8288;&gt; 2-3에서 단계별로 확인)</p>
+<h3 id="2-1.-%EA%B2%B0%EC%B8%A1%EA%B3%BC-%EC%A4%91%EB%B3%B5-%EB%8D%94-%EC%9E%90%EC%84%B8%ED%9E%88-%EB%B3%B4%EA%B8%B0">2-1. 결측과 중복 더 자세히 보기<a class="anchor-link" href="#2-1.-%EA%B2%B0%EC%B8%A1%EA%B3%BC-%EC%A4%91%EB%B3%B5-%EB%8D%94-%EC%9E%90%EC%84%B8%ED%9E%88-%EB%B3%B4%EA%B8%B0">¶</a></h3><p>조회수는 빈 칸이 없지만 다른 열은 다르다. 결측은 왜 비었는지에 따라 세 가지로 나눈다 (<a href="https://en.wikipedia.org/wiki/Missing_data">결측 데이터</a>).</p>
+<ul>
+<li>MCAR (완전 무작위 결측) : 비어 있는 게 아무것과도 관계없다. -&#8288;&gt; 빈 행을 빼도 결과가 치우치지 않는다.</li>
+<li>MAR (무작위 결측) : 비어 있는 게 다른 관측된 변수(예: 채널)와 관계있다.</li>
+<li>MNAR (비무작위 결측) : 비어 있는 게 그 값 자체와 관계있다. (예: 좋아요가 적어서 숨김)</li>
+</ul>
+<p>열마다 몇 개가 비었고, 어느 채널에 몰려 있는지 확인한다.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=61641541">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 열마다 결측(빈 칸)이 몇 개인지</span>
+<span class="n">miss</span> <span class="o">=</span> <span class="n">raw</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="o">.</span><span class="n">to_frame</span><span class="p">(</span><span class="s2">"결측 수"</span><span class="p">)</span>
+<span class="n">miss</span><span class="p">[</span><span class="s2">"비율(%)"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">miss</span><span class="p">[</span><span class="s2">"결측 수"</span><span class="p">]</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">raw</span><span class="p">)</span> <span class="o">*</span> <span class="mi">100</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">miss</span><span class="p">[</span><span class="n">miss</span><span class="p">[</span><span class="s2">"결측 수"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">])</span>
+
+<span class="c1"># 좋아요·댓글 결측이 어느 채널에 몰려 있나</span>
+<span class="n">by_ch</span> <span class="o">=</span> <span class="p">(</span><span class="n">raw</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">좋아요_결측</span><span class="o">=</span><span class="n">raw</span><span class="p">[</span><span class="s2">"likes"</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">(),</span> <span class="n">댓글_결측</span><span class="o">=</span><span class="n">raw</span><span class="p">[</span><span class="s2">"comments"</span><span class="p">]</span><span class="o">.</span><span class="n">isna</span><span class="p">())</span>
+            <span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s2">"분야"</span><span class="p">,</span> <span class="s2">"채널"</span><span class="p">])[[</span><span class="s2">"좋아요_결측"</span><span class="p">,</span> <span class="s2">"댓글_결측"</span><span class="p">]]</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+<span class="n">by_ch</span><span class="p">[</span><span class="s2">"영상 수"</span><span class="p">]</span> <span class="o">=</span> <span class="n">raw</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s2">"분야"</span><span class="p">,</span> <span class="s2">"채널"</span><span class="p">])</span><span class="o">.</span><span class="n">size</span><span class="p">()</span>
+<span class="n">by_ch</span><span class="p">[(</span><span class="n">by_ch</span><span class="p">[</span><span class="s2">"좋아요_결측"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)</span> <span class="o">|</span> <span class="p">(</span><span class="n">by_ch</span><span class="p">[</span><span class="s2">"댓글_결측"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">)]</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"좋아요_결측"</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">6</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>결측 수</th>
+<th>비율(%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>likes</th>
+<td>408</td>
+<td>2.5</td>
+</tr>
+<tr>
+<th>comments</th>
+<td>24</td>
+<td>0.1</td>
+</tr>
+<tr>
+<th>tags</th>
+<td>1963</td>
+<td>12.0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="jp-OutputArea-child jp-OutputArea-executeResult">
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
+<div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th></th>
+<th>좋아요_결측</th>
+<th>댓글_결측</th>
+<th>영상 수</th>
+</tr>
+<tr>
+<th>분야</th>
+<th>채널</th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>게임</th>
+<th>LCK</th>
+<td>341</td>
+<td>0</td>
+<td>400</td>
+</tr>
+<tr>
+<th>먹방</th>
+<th>백종원 PAIK JONG WON</th>
+<td>40</td>
+<td>13</td>
+<td>171</td>
+</tr>
+<tr>
+<th>테크</th>
+<th>가전주부</th>
+<td>15</td>
+<td>0</td>
+<td>74</td>
+</tr>
+<tr>
+<th>뉴스</th>
+<th>14F 일사에프</th>
+<td>8</td>
+<td>0</td>
+<td>400</td>
+</tr>
+<tr>
+<th>먹방</th>
+<th>히밥heebab</th>
+<td>2</td>
+<td>0</td>
+<td>400</td>
+</tr>
+<tr>
+<th>게임</th>
+<th>테스터훈 TesterHoon</th>
+<td>1</td>
+<td>3</td>
+<td>400</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=6c72d6c8">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<ul>
+<li>좋아요 : 408개(2.5%)가 비었는데 그중 341개가 LCK다. LCK 영상 400개 중 85%다. -&#8288;&gt; 채널이 좋아요 수를 숨긴 것이다. 비어 있는 게 채널과 관계있으니 MCAR이 아니라 MAR에 가깝다. (좋아요가 적은 영상만 골라 숨겼다면 MNAR일 수도 있다)</li>
+<li>댓글 : 24개(0.1%). 백종원(13개)을 빼면 채널마다 1~3개라 댓글을 막아 둔 영상으로 보인다.</li>
+<li>태그 : 1,963개(12.0%)가 비었는데 이건 결측이라기보다 '태그를 안 단 것'이다. -&#8288;&gt; 비어 있는 것 자체가 값이다.</li>
+<li>조회수 : 조회수를 비공개로 한 영상은 수집할 때 이미 뺐다 (1-2). 이것도 결측을 행째로 지우는 처리다.</li>
+</ul>
+<p>결정 : 좋아요·댓글·태그는 분석에 쓰지 않는다. -&#8288;&gt; 채워 넣기(imputation)를 할 필요가 없다.</p>
+<p>만약 좋아요를 썼다면? 결측 행을 지우면 LCK가 거의 통째로 빠지고, 평균으로 채우면 LCK 영상이 전부 같은 값이 된다. -&#8288;&gt; 어느 쪽이든 게임 분석이 치우쳤을 것이다.</p>
+<p>중복도 한 번 더 본다. 영상 ID 중복은 없었는데, 제목까지 같은 영상은 어떨까?</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=40be1749">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 영상 ID 중복은 없었다. 그럼 같은 채널에 제목이 똑같은 영상은?</span>
+<span class="n">same</span> <span class="o">=</span> <span class="n">raw</span><span class="p">[</span><span class="n">raw</span><span class="o">.</span><span class="n">duplicated</span><span class="p">([</span><span class="s2">"채널"</span><span class="p">,</span> <span class="s2">"title"</span><span class="p">],</span> <span class="n">keep</span><span class="o">=</span><span class="kc">False</span><span class="p">)]</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"같은 채널·같은 제목인 영상:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">same</span><span class="p">),</span> <span class="s2">"개 /"</span><span class="p">,</span> <span class="n">same</span><span class="p">[</span><span class="s2">"채널"</span><span class="p">]</span><span class="o">.</span><span class="n">nunique</span><span class="p">(),</span> <span class="s2">"개 채널"</span><span class="p">)</span>
+<span class="n">same</span><span class="o">.</span><span class="n">sort_values</span><span class="p">([</span><span class="s2">"채널"</span><span class="p">,</span> <span class="s2">"title"</span><span class="p">])[[</span><span class="s2">"채널"</span><span class="p">,</span> <span class="s2">"title"</span><span class="p">,</span> <span class="s2">"published_at"</span><span class="p">,</span> <span class="s2">"views"</span><span class="p">]]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">6</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>같은 채널·같은 제목인 영상: 33 개 / 6 개 채널
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child jp-OutputArea-executeResult">
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
+<div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>채널</th>
+<th>title</th>
+<th>published_at</th>
+<th>views</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>11606</th>
+<td>YTN</td>
+<td>사도광산 약속도 안 지키는데...일 세계유산 또 추진 / YTN</td>
+<td>2026-09-13T12:32:34Z</td>
+<td>12181</td>
+</tr>
+<tr>
+<th>11703</th>
+<td>YTN</td>
+<td>사도광산 약속도 안 지키는데...일 세계유산 또 추진 / YTN</td>
+<td>2026-09-13T14:33:05Z</td>
+<td>6405</td>
+</tr>
+<tr>
+<th>11517</th>
+<td>YTN</td>
+<td>후티 "사우디 석유시설 타격·전투기 격추"..."미, 후티와 비밀회동" / YTN</td>
+<td>2026-09-16T23:37:58Z</td>
+<td>9931</td>
+</tr>
+<tr>
+<th>11554</th>
+<td>YTN</td>
+<td>후티 "사우디 석유시설 타격·전투기 격추"..."미, 후티와 비밀회동" / YTN</td>
+<td>2026-09-16T21:22:34Z</td>
+<td>41013</td>
+</tr>
+<tr>
+<th>15501</th>
+<td>Hongyu ASMR 홍유</td>
+<td>ASMR DIY FRUITS CAKE, SOUR LEMON LIME 직접 만든 화과...</td>
+<td>2024-06-17T12:00:56Z</td>
+<td>21646977</td>
+</tr>
+<tr>
+<th>15634</th>
+<td>Hongyu ASMR 홍유</td>
+<td>ASMR DIY FRUITS CAKE, SOUR LEMON LIME 직접 만든 화과...</td>
+<td>2024-08-20T12:00:03Z</td>
+<td>802658</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=ec40941c">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p>같은 채널에 제목이 똑같은 영상이 33개(6개 채널) 있다. 하지만 업로드 시각과 조회수가 다르다. YTN은 같은 날 같은 제목으로 두 번 올렸고, ASMR 채널은 몇 달 뒤 같은 제목으로 다시 올렸다 (홍유 : 2,165만 회 vs 80만 회).</p>
+<p>-&#8288;&gt; 영상 ID가 다르면 다른 영상이다. 지우지 않고 그대로 둔다. 16,425개 중 33개라 결과에 주는 영향도 작다.</p>
+</div>
+</div>
+</div>
+</div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=74ece5ac">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>중복과 결측은 없다. 영상이 적은 채널(1분요리 뚝딱이형 등)은 3분 이하 영상을 빼서 그런 것이다.</p>
-<h3 id="2-1.-%EC%A1%B0%ED%9A%8C%EC%88%98%EB%A5%BC-%22%EA%B7%B8-%EC%B1%84%EB%84%90-%ED%8F%89%EC%86%8C%EB%B3%B4%EB%8B%A4-%EB%AA%87-%EB%B0%B0%22%EB%A1%9C-%EB%B0%94%EA%BE%B8%EA%B8%B0">2-1. 조회수를 "그 채널 평소보다 몇 배"로 바꾸기<a class="anchor-link" href="#2-1.-%EC%A1%B0%ED%9A%8C%EC%88%98%EB%A5%BC-%22%EA%B7%B8-%EC%B1%84%EB%84%90-%ED%8F%89%EC%86%8C%EB%B3%B4%EB%8B%A4-%EB%AA%87-%EB%B0%B0%22%EB%A1%9C-%EB%B0%94%EA%BE%B8%EA%B8%B0">¶</a></h3><p>구독자 1,000만 채널과 30만 채널의 조회수를 그대로 비교하면 제목이 아니라 채널 크기를 비교하게 된다. -&gt; 영상마다 같은 채널·같은 해에 올린 영상들의 중앙값으로 나눠야 한다.</p>
-<p>과제 2에서 연봉을 연도별로 표준화한 것과 같은 아이디어다. 평균 대신 중앙값을 쓴 이유는 크게 터진 영상 몇 개에 평균이 끌려가기 때문이다. 그룹마다 계산한 값을 원래 행에 붙일 때는 과제 2 때처럼 pandas의 <a href="https://pandas.pydata.org/docs/user_guide/groupby.html#transformation"><code>groupby().transform()</code></a>을 썼다.</p>
+<h3 id="2-2.-%EC%A1%B0%ED%9A%8C%EC%88%98%EB%A5%BC-%22%EA%B7%B8-%EC%B1%84%EB%84%90-%ED%8F%89%EC%86%8C%EB%B3%B4%EB%8B%A4-%EB%AA%87-%EB%B0%B0%22%EB%A1%9C-%EB%B0%94%EA%BE%B8%EA%B8%B0">2-2. 조회수를 "그 채널 평소보다 몇 배"로 바꾸기<a class="anchor-link" href="#2-2.-%EC%A1%B0%ED%9A%8C%EC%88%98%EB%A5%BC-%22%EA%B7%B8-%EC%B1%84%EB%84%90-%ED%8F%89%EC%86%8C%EB%B3%B4%EB%8B%A4-%EB%AA%87-%EB%B0%B0%22%EB%A1%9C-%EB%B0%94%EA%BE%B8%EA%B8%B0">¶</a></h3><p>구독자 1,000만 채널과 30만 채널의 조회수를 그대로 비교하면 제목이 아니라 채널 크기를 비교하게 된다. -&#8288;&gt; 영상마다 같은 채널·같은 해에 올린 영상들의 중앙값으로 나눠야 한다.</p>
+<p>과제 2에서 연봉을 연도별로 표준화한 것과 같은 아이디어다. Lecture 5에서 데이터의 중심을 재는 방법으로 평균과 중앙값을 배웠는데, 여기서는 중앙값을 썼다. 크게 터진 영상 몇 개에 평균이 끌려가기 때문이다. 그룹마다 계산한 값을 원래 행에 붙일 때는 과제 2 때처럼 pandas의 <a href="https://pandas.pydata.org/docs/user_guide/groupby.html#transformation"><code>groupby().transform()</code></a>을 썼다.</p>
 <blockquote>
 <p><strong>상대 조회수 = (이 영상의 조회수 + 1) ÷ (같은 채널·같은 해 영상의 중앙값 조회수 + 1)</strong></p>
 </blockquote>
 <ul>
-<li>같은 해끼리 비교 -&gt; "오래된 영상일수록 조회수가 많다"는 효과를 줄인다. (+1은 조회수 0 대비)</li>
+<li>같은 해끼리 비교 -&#8288;&gt; "오래된 영상일수록 조회수가 많다"는 효과를 줄인다. (+1은 조회수 0 대비)</li>
 <li>분석에는 log2(상대 조회수)를 쓴다. 0이면 평소만큼, +1이면 평소의 2배, −1이면 절반이다.</li>
 <li>분류에 쓸 레이블 <code>above</code> : 상대 조회수가 1보다 크면 '평소보다 잘 됨'(1). 중앙값 기준이라 거의 반반으로 나뉜다.</li>
 <li>같은 채널·같은 해 영상이 10개 미만이면 중앙값이 불안정해서 뺐다.</li>
@@ -9528,8 +9829,210 @@ dtype: int64</pre>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>분석 대상은 <strong>16,391개</strong>다. 네 분야 모두 중앙값이 0이고, 뉴스만 표준편차가 2.13으로 다른 분야(0.95~1.07)의 두 배가 넘는다. -&gt; 뉴스는 평소보다 크게 터지거나 크게 망하는 영상이 많다고 볼 수 있다.</p>
-<h3 id="2-2.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%95%9C%EA%B3%84-%ED%99%95%EC%9D%B8:-%EB%89%B4%EC%8A%A4-%EC%97%85%EB%A1%9C%EB%93%9C-%EB%AA%A9%EB%A1%9D%EC%9D%80-20,000%EA%B0%9C%EA%B9%8C%EC%A7%80%EB%A7%8C">2-2. 데이터 한계 확인: 뉴스 업로드 목록은 20,000개까지만<a class="anchor-link" href="#2-2.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%95%9C%EA%B3%84-%ED%99%95%EC%9D%B8:-%EB%89%B4%EC%8A%A4-%EC%97%85%EB%A1%9C%EB%93%9C-%EB%AA%A9%EB%A1%9D%EC%9D%80-20,000%EA%B0%9C%EA%B9%8C%EC%A7%80%EB%A7%8C">¶</a></h3><p>위 표를 보면 뉴스는 4,800개 중 3,860개가 2026년 영상이다. 다른 분야는 연도별로 고른데 뉴스만 이상하다. 그래서 뉴스 채널의 업로드 목록이 언제까지 거슬러 올라갔는지 확인해 봤다.</p>
+<p>분석 대상은 <strong>16,391개</strong>다. 네 분야 모두 중앙값이 0이고, 뉴스만 표준편차가 2.13으로 다른 분야(0.95~1.07)의 두 배가 넘는다. -&#8288;&gt; 뉴스는 평소보다 크게 터지거나 크게 망하는 영상이 많다고 볼 수 있다.</p>
+<h3 id="2-3.-%EB%8B%A8%EA%B3%84%EB%B3%84%EB%A1%9C-%EB%AA%87-%EA%B0%9C%EA%B0%80-%EB%82%A8%EC%95%98%EB%82%98">2-3. 단계별로 몇 개가 남았나<a class="anchor-link" href="#2-3.-%EB%8B%A8%EA%B3%84%EB%B3%84%EB%A1%9C-%EB%AA%87-%EA%B0%9C%EA%B0%80-%EB%82%A8%EC%95%98%EB%82%98">¶</a></h3><p>수집 규칙(1-2)과 상대 조회수 규칙(2-2)으로 영상이 여러 번 걸러졌다. 채널마다 업로드 목록에서 분석까지 몇 개가 남았는지 단계별로 센다.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=e10684ff">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea">
+<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
+<div class="cm-editor cm-s-jupyter">
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 채널마다 업로드 목록 -&#8288;&gt; 기간 안 후보 -&#8288;&gt; 수집 -&#8288;&gt; 분석까지 몇 개가 남았는지</span>
+<span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">channels_final</span><span class="o">.</span><span class="n">iterrows</span><span class="p">():</span>
+    <span class="n">lst</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="sa">f</span><span class="s2">"data/lists/</span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="s1">'channel_id'</span><span class="p">]</span><span class="si">}</span><span class="s2">.csv"</span><span class="p">)</span>
+    <span class="n">lst</span><span class="p">[</span><span class="s2">"published_at"</span><span class="p">]</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_datetime</span><span class="p">(</span><span class="n">lst</span><span class="p">[</span><span class="s2">"published_at"</span><span class="p">],</span> <span class="n">utc</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">got</span> <span class="o">=</span> <span class="n">raw</span><span class="p">[</span><span class="n">raw</span><span class="p">[</span><span class="s2">"channel_id"</span><span class="p">]</span> <span class="o">==</span> <span class="n">r</span><span class="p">[</span><span class="s2">"channel_id"</span><span class="p">]]</span>
+    <span class="n">cutoff</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_datetime</span><span class="p">(</span><span class="n">got</span><span class="p">[</span><span class="s2">"collected_at"</span><span class="p">])</span><span class="o">.</span><span class="n">min</span><span class="p">()</span> <span class="o">-</span> <span class="n">pd</span><span class="o">.</span><span class="n">Timedelta</span><span class="p">(</span><span class="n">days</span><span class="o">=</span><span class="mi">14</span><span class="p">)</span>   <span class="c1"># 수집한 날 기준 14일 전</span>
+    <span class="n">in_range</span> <span class="o">=</span> <span class="n">lst</span><span class="p">[(</span><span class="n">lst</span><span class="p">[</span><span class="s2">"published_at"</span><span class="p">]</span> <span class="o">&gt;=</span> <span class="n">START</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">lst</span><span class="p">[</span><span class="s2">"published_at"</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">cutoff</span><span class="p">)]</span>
+    <span class="n">rows</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">"분야"</span><span class="p">:</span> <span class="n">r</span><span class="p">[</span><span class="s2">"분야"</span><span class="p">],</span> <span class="s2">"채널"</span><span class="p">:</span> <span class="n">r</span><span class="p">[</span><span class="s2">"찾은 채널"</span><span class="p">],</span>
+                 <span class="s2">"① 업로드 목록"</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">lst</span><span class="p">),</span>
+                 <span class="s2">"② 2023년 이후·14일 이상"</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">in_range</span><span class="p">),</span>
+                 <span class="s2">"③ 수집 (조건 통과, 최대 400)"</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">got</span><span class="p">),</span>
+                 <span class="s2">"④ 분석 (같은 채널·해 10개 이상)"</span><span class="p">:</span> <span class="nb">int</span><span class="p">((</span><span class="n">videos</span><span class="p">[</span><span class="s2">"channel_id"</span><span class="p">]</span> <span class="o">==</span> <span class="n">r</span><span class="p">[</span><span class="s2">"channel_id"</span><span class="p">])</span><span class="o">.</span><span class="n">sum</span><span class="p">())})</span>
+<span class="n">funnel</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">rows</span><span class="p">)</span>
+<span class="n">steps</span> <span class="o">=</span> <span class="n">funnel</span><span class="o">.</span><span class="n">columns</span><span class="p">[</span><span class="mi">2</span><span class="p">:]</span>
+<span class="n">display</span><span class="p">(</span><span class="n">funnel</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"분야"</span><span class="p">)[</span><span class="n">steps</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">FIELDS</span><span class="p">])</span>
+
+<span class="c1"># 400개를 못 채운 채널은 후보를 끝까지 다 확인했다 -&#8288;&gt; 후보 중 몇 %가 쇼츠·라이브·비공개라서 빠졌나</span>
+<span class="n">under</span> <span class="o">=</span> <span class="n">funnel</span><span class="p">[</span><span class="n">funnel</span><span class="p">[</span><span class="n">steps</span><span class="p">[</span><span class="mi">2</span><span class="p">]]</span> <span class="o">&lt;</span> <span class="mi">400</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+<span class="n">under</span><span class="p">[</span><span class="s2">"빠진 비율(%)"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">under</span><span class="p">[</span><span class="n">steps</span><span class="p">[</span><span class="mi">2</span><span class="p">]]</span> <span class="o">/</span> <span class="n">under</span><span class="p">[</span><span class="n">steps</span><span class="p">[</span><span class="mi">1</span><span class="p">]]))</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"400개를 못 채운 채널 </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">under</span><span class="p">)</span><span class="si">}</span><span class="s2">개: 후보 </span><span class="si">{</span><span class="n">under</span><span class="p">[</span><span class="n">steps</span><span class="p">[</span><span class="mi">1</span><span class="p">]]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2">개 중 "</span>
+      <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="mi">100</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">under</span><span class="p">[</span><span class="n">steps</span><span class="p">[</span><span class="mi">2</span><span class="p">]]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">under</span><span class="p">[</span><span class="n">steps</span><span class="p">[</span><span class="mi">1</span><span class="p">]]</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">%가 빠짐"</span><span class="p">)</span>
+<span class="n">under</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"빠진 비율(%)"</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)[[</span><span class="s2">"분야"</span><span class="p">,</span> <span class="s2">"채널"</span><span class="p">,</span> <span class="n">steps</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="n">steps</span><span class="p">[</span><span class="mi">2</span><span class="p">],</span> <span class="s2">"빠진 비율(%)"</span><span class="p">]]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
+<div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>① 업로드 목록</th>
+<th>② 2023년 이후·14일 이상</th>
+<th>③ 수집 (조건 통과, 최대 400)</th>
+<th>④ 분석 (같은 채널·해 10개 이상)</th>
+</tr>
+<tr>
+<th>분야</th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>뉴스</th>
+<td>201600</td>
+<td>177958</td>
+<td>4800</td>
+<td>4800</td>
+</tr>
+<tr>
+<th>게임</th>
+<td>21350</td>
+<td>20328</td>
+<td>4254</td>
+<td>4239</td>
+</tr>
+<tr>
+<th>테크</th>
+<td>6733</td>
+<td>5876</td>
+<td>3309</td>
+<td>3297</td>
+</tr>
+<tr>
+<th>먹방</th>
+<td>11800</td>
+<td>10663</td>
+<td>4062</td>
+<td>4055</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>400개를 못 채운 채널 17개: 후보 9,306개 중 56.7%가 빠짐
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child jp-OutputArea-executeResult">
+<div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output jp-OutputArea-executeResult" data-mime-type="text/html" tabindex="0">
+<div>
+<style scoped="">
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+<thead>
+<tr style="text-align: right;">
+<th></th>
+<th>분야</th>
+<th>채널</th>
+<th>② 2023년 이후·14일 이상</th>
+<th>③ 수집 (조건 통과, 최대 400)</th>
+<th>빠진 비율(%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>36</th>
+<td>먹방</td>
+<td>1분요리 뚝딱이형</td>
+<td>1949</td>
+<td>34</td>
+<td>98.3</td>
+</tr>
+<tr>
+<th>29</th>
+<td>테크</td>
+<td>오목교 전자상가</td>
+<td>716</td>
+<td>64</td>
+<td>91.1</td>
+</tr>
+<tr>
+<th>13</th>
+<td>게임</td>
+<td>메이플스토리</td>
+<td>322</td>
+<td>82</td>
+<td>74.5</td>
+</tr>
+<tr>
+<th>39</th>
+<td>테크</td>
+<td>JM</td>
+<td>870</td>
+<td>341</td>
+<td>60.8</td>
+</tr>
+<tr>
+<th>25</th>
+<td>테크</td>
+<td>가전주부</td>
+<td>168</td>
+<td>74</td>
+<td>56.0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=83a2447d">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<ul>
+<li>뉴스는 업로드 목록이 201,600개다. 게임(21,350개)의 약 9배, 테크(6,733개)의 약 30배다. 하루에 수십 개씩 올리기 때문이다. -&#8288;&gt; 채널당 400개로 자르지 않았으면 뉴스가 데이터를 거의 다 차지했을 것이다.</li>
+<li>400개를 못 채운 17개 채널은 후보를 끝까지 다 확인했다. 후보 9,306개 중 56.7%가 빠졌다. 빠진 이유를 따로 저장하지는 않아서 나눌 수는 없지만, 1분요리 뚝딱이형(98.3%), 오목교 전자상가(91.1%)처럼 짧은 영상이 많은 채널에서 많이 빠진 걸 보면 대부분 3분 이하 영상(쇼츠)일 것이다.</li>
+<li>마지막으로 같은 채널·같은 해 영상이 10개 미만인 그룹을 빼서 16,425개 -&#8288;&gt; 16,391개가 됐다.</li>
+</ul>
+<h3 id="2-4.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%95%9C%EA%B3%84-%ED%99%95%EC%9D%B8:-%EB%89%B4%EC%8A%A4-%EC%97%85%EB%A1%9C%EB%93%9C-%EB%AA%A9%EB%A1%9D%EC%9D%80-20,000%EA%B0%9C%EA%B9%8C%EC%A7%80%EB%A7%8C">2-4. 데이터 한계 확인: 뉴스 업로드 목록은 20,000개까지만<a class="anchor-link" href="#2-4.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%95%9C%EA%B3%84-%ED%99%95%EC%9D%B8:-%EB%89%B4%EC%8A%A4-%EC%97%85%EB%A1%9C%EB%93%9C-%EB%AA%A9%EB%A1%9D%EC%9D%80-20,000%EA%B0%9C%EA%B9%8C%EC%A7%80%EB%A7%8C">¶</a></h3><p>2장 맨 앞의 분야 × 연도 표를 보면 뉴스는 4,800개 중 3,860개가 2026년 영상이다. 다른 분야는 연도별로 고른데 뉴스만 이상하다. 그래서 뉴스 채널의 업로드 목록이 언제까지 거슬러 올라갔는지 확인해 봤다.</p>
 </div>
 </div>
 </div>
@@ -9670,7 +10173,7 @@ dtype: int64</pre>
 <p>영상을 많이 올리는 방송사 채널은 API가 업로드 목록을 최근 것부터 20,000개까지만 돌려준다. 방송사 9개 채널은 목록이 정확히 20,000개에서 끊겨서 2026년 영상만 남았다.</p>
 <p>결정 : 데이터는 그대로 둔다.</p>
 <p>이유 : 상대 조회수는 같은 채널·같은 해 안에서 비교하므로 RQ2~4에는 영향이 작다. 다만 연도별 추세(그림 2)에서는 뉴스는 2023년부터 모두 받은 3개 채널(슈카월드, 14F, 연합뉴스)만 쓴다.</p>
-<h3 id="2-3.-%EC%A0%9C%EB%AA%A9%EC%97%90%EC%84%9C-%EC%96%B4%EA%B7%B8%EB%A1%9C-%ED%8A%B9%EC%A7%95-%EB%BD%91%EA%B8%B0">2-3. 제목에서 어그로 특징 뽑기<a class="anchor-link" href="#2-3.-%EC%A0%9C%EB%AA%A9%EC%97%90%EC%84%9C-%EC%96%B4%EA%B7%B8%EB%A1%9C-%ED%8A%B9%EC%A7%95-%EB%BD%91%EA%B8%B0">¶</a></h3><p><a href="https://docs.python.org/3/library/re.html">정규표현식</a>으로 제목마다 8가지 특징이 있으면 1, 없으면 0으로 표시한다.</p>
+<h3 id="2-5.-%EC%A0%9C%EB%AA%A9%EC%97%90%EC%84%9C-%EC%96%B4%EA%B7%B8%EB%A1%9C-%ED%8A%B9%EC%A7%95-%EB%BD%91%EA%B8%B0">2-5. 제목에서 어그로 특징 뽑기<a class="anchor-link" href="#2-5.-%EC%A0%9C%EB%AA%A9%EC%97%90%EC%84%9C-%EC%96%B4%EA%B7%B8%EB%A1%9C-%ED%8A%B9%EC%A7%95-%EB%BD%91%EA%B8%B0">¶</a></h3><p><a href="https://docs.python.org/3/library/re.html">정규표현식</a>으로 제목마다 8가지 특징이 있으면 1, 없으면 0으로 표시한다.</p>
 <table>
 <thead>
 <tr>
@@ -9859,7 +10362,7 @@ dtype: int64</pre>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>뉴스는 괄호(약 55%)와 말줄임표(약 50%)가, 게임은 괄호(약 33%)가 가장 많다. 그런데 이게 정말 어그로일까? -&gt; 괄호 안에 무엇이 들어 있는지 직접 열어 봤다.</p>
+<p>뉴스는 괄호(약 55%)와 말줄임표(약 50%)가, 게임은 괄호(약 33%)가 가장 많다. 그런데 이게 정말 어그로일까? -&#8288;&gt; 괄호 안에 무엇이 들어 있는지 직접 열어 봤다.</p>
 </div>
 </div>
 </div>
@@ -10247,7 +10750,7 @@ Name: f_ellipsis, dtype: float64</pre>
 <li>괄호 : 안에 든 건 대부분 이름표다. [뉴스.zip/MBC뉴스], [뉴스플레이리스트], [테스터훈], [탬탬버린]처럼 프로그램·시리즈·채널 이름이 들어 있다. 낚시성 괄호는 채널A의 [속보] 정도만 눈에 띈다.</li>
 <li>말줄임표 : 뉴스 방송사가 두 사건을 '…'로 잇는 습관이다. 연합뉴스TV, YTN, 연합뉴스는 제목의 80% 이상에 말줄임표가 있다.</li>
 </ul>
-<p>이대로 세면 뉴스의 어그로 지수만 부풀려진다 -&gt; 규칙을 고쳐야 한다.</p>
+<p>이대로 세면 뉴스의 어그로 지수만 부풀려진다 -&#8288;&gt; 규칙을 고쳐야 한다.</p>
 <ul>
 <li>괄호는 안에 단독·속보·긴급·특보가 있을 때만 센다 (<code>f_bracket_hook</code>). 괄호 안의 충격·실화 같은 단어는 자극 단어 사전이 이미 잡는다.</li>
 <li>말줄임표는 참고용으로만 남기고 어그로 지수에서 뺀다.</li>
@@ -10388,7 +10891,7 @@ Name: f_ellipsis, dtype: float64</pre>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>괄호는 전체 제목의 26.8%에서 0.7%로 줄었다. 뉴스의 평균 어그로 지수는 0.47로 네 분야 중 가장 낮아졌다.</p>
-<h3 id="2-4.-SQLite%EC%97%90-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0">2-4. SQLite에 저장하기<a class="anchor-link" href="#2-4.-SQLite%EC%97%90-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0">¶</a></h3><p>정리한 데이터를 <a href="https://docs.python.org/3/library/sqlite3.html">SQLite</a> 파일 하나(<code>data/youtube.sqlite</code>)에 테이블 3개로 저장한다.</p>
+<h3 id="2-6.-SQLite%EC%97%90-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0">2-6. SQLite에 저장하기<a class="anchor-link" href="#2-6.-SQLite%EC%97%90-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0">¶</a></h3><p>정리한 데이터를 <a href="https://docs.python.org/3/library/sqlite3.html">SQLite</a> 파일 하나(<code>data/youtube.sqlite</code>)에 테이블 3개로 저장한다. Lecture 4에서 배운 tidy data 원칙대로 테이블마다 한 행이 같은 관찰 단위(채널 하나, 영상 하나)가 되게 나눴다.</p>
 <table>
 <thead>
 <tr>
@@ -10514,7 +11017,7 @@ Name: f_ellipsis, dtype: float64</pre>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p><strong>분석은 여기서부터 시작한다.</strong> SQLite에서 두 테이블을 조인해서 불러오므로 앞의 수집·정리 셀을 다시 돌리지 않아도 된다.</p>
+<p><strong>분석은 여기서부터 시작한다.</strong> SQLite에서 두 테이블을 조인해서(Lecture 4의 JOIN) 불러오므로 앞의 수집·정리 셀을 다시 돌리지 않아도 된다.</p>
 </div>
 </div>
 </div>
@@ -10557,10 +11060,10 @@ Name: f_ellipsis, dtype: float64</pre>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="3.-%ED%95%9C%EA%B5%AD%EC%96%B4-%EC%A0%9C%EB%AA%A9%EC%9D%84-%EB%8B%A8%EC%96%B4%EB%A1%9C-%EB%82%98%EB%88%84%EA%B8%B0">3. 한국어 제목을 단어로 나누기<a class="anchor-link" href="#3.-%ED%95%9C%EA%B5%AD%EC%96%B4-%EC%A0%9C%EB%AA%A9%EC%9D%84-%EB%8B%A8%EC%96%B4%EB%A1%9C-%EB%82%98%EB%88%84%EA%B8%B0">¶</a></h2><p>머신러닝과 단어 분석을 하려면 제목을 단어로 나눠야 한다. 그런데 수업에서 쓴 영어용 방법(띄어쓰기, <a href="https://scikit-learn.org/stable/modules/feature_extraction.html#text-feature-extraction">sklearn 기본 분석기</a>)은 한국어에 잘 맞지 않는다. 조사가 붙어서 '발열'과 '발열과'를 다른 단어로 센다. -&gt; 한국어 형태소 분석기 <a href="https://github.com/bab2min/kiwipiepy">Kiwi</a>(<code>kiwipiepy</code>)를 썼다. 자바가 필요 없어서 설치가 쉽다.</p>
+<h2 id="3.-%ED%95%9C%EA%B5%AD%EC%96%B4-%EC%A0%9C%EB%AA%A9%EC%9D%84-%EB%8B%A8%EC%96%B4%EB%A1%9C-%EB%82%98%EB%88%84%EA%B8%B0">3. 한국어 제목을 단어로 나누기<a class="anchor-link" href="#3.-%ED%95%9C%EA%B5%AD%EC%96%B4-%EC%A0%9C%EB%AA%A9%EC%9D%84-%EB%8B%A8%EC%96%B4%EB%A1%9C-%EB%82%98%EB%88%84%EA%B8%B0">¶</a></h2><p>머신러닝과 단어 분석을 하려면 제목을 단어로 나눠야 한다. 그런데 Lecture 9·Practice 07에서 쓴 영어용 방법(띄어쓰기, <a href="https://scikit-learn.org/stable/modules/feature_extraction.html#text-feature-extraction">sklearn 기본 분석기</a>)은 한국어에 잘 맞지 않는다. 조사가 붙어서 '발열'과 '발열과'를 다른 단어로 센다. -&#8288;&gt; 한국어 형태소 분석기 <a href="https://github.com/bab2min/kiwipiepy">Kiwi</a>(<code>kiwipiepy</code>)를 썼다. 자바가 필요 없어서 설치가 쉽다.</p>
 <ul>
 <li>일반명사, 고유명사, 동사, 형용사, 어근, 영어만 남긴다.</li>
-<li>동사·형용사는 '~다'를 붙여 원형으로 만든다 (떨어진 -&gt; 떨어지다).</li>
+<li>동사·형용사는 '~다'를 붙여 원형으로 만든다 (떨어진 -&#8288;&gt; 떨어지다).</li>
 <li>NNG, VV 같은 품사 기호의 뜻은 Kiwi 저장소의 품사 태그표에 정리돼 있다.</li>
 </ul>
 <p>아래에서 세 방법을 같은 제목에 돌려서 비교했다.</p>
@@ -10636,7 +11139,8 @@ Name: f_ellipsis, dtype: float64</pre>
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>비교해 보니 Kiwi만 '발열'을 두 번 같은 단어로 셌다. 그런데 분야별 상위 단어를 채널 이름과 해시태그(연합뉴스, kbs, 탬탬버린, asmr, mukbang 등)가 차지했다. -&gt; 괄호 때와 같은 문제다. 채널이 매번 붙이는 형식 단어를 빼야 된다.</p>
+<p>비교해 보니 Kiwi만 '발열'을 두 번 같은 단어로 셌다. 그런데 분야별 상위 단어를 채널 이름과 해시태그(연합뉴스, kbs, 탬탬버린, asmr, mukbang 등)가 차지했다. -&#8288;&gt; 괄호 때와 같은 문제다. 채널이 매번 붙이는 형식 단어를 빼야 된다.</p>
+<p>Practice 07에서는 이미 만들어진 영어 불용어 목록을 썼다. 하지만 여기서 문제인 건 흔한 일반 단어가 아니라 채널마다 붙는 형식 단어라서 규칙을 직접 만들었다.</p>
 <p><strong>불용어 규칙 세 가지</strong></p>
 <ol>
 <li>채널 형식 단어 : 한 채널 제목의 30% 이상에 나오는 단어. 그 채널에서만 뺀다.</li>
@@ -10644,7 +11148,7 @@ Name: f_ellipsis, dtype: float64</pre>
 <li>한 글자 영어 : s, f 등</li>
 </ol>
 <p>1번을 "그 채널에서만" 빼는 이유</p>
-<p>처음에는 걸린 단어를 전체에서 뺐다. 그랬더니 갤럭시·아이폰·리뷰·공포처럼 내용을 나타내는 단어까지 사라졌다. 한 채널이 그 주제만 다뤄서 30%를 넘은 것뿐인데 다른 채널의 의미 있는 단어까지 지운 것이다. -&gt; 채널별로 빼면 사람이 예외 단어를 고르지 않고 규칙 하나로 해결된다.</p>
+<p>처음에는 걸린 단어를 전체에서 뺐다. 그랬더니 갤럭시·아이폰·리뷰·공포처럼 내용을 나타내는 단어까지 사라졌다. 한 채널이 그 주제만 다뤄서 30%를 넘은 것뿐인데 다른 채널의 의미 있는 단어까지 지운 것이다. -&#8288;&gt; 채널별로 빼면 사람이 예외 단어를 고르지 않고 규칙 하나로 해결된다.</p>
 </div>
 </div>
 </div>
@@ -10728,7 +11232,7 @@ tokens 테이블 저장 완료
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>걸린 단어는 대부분 채널 이름(ytn, kbs, 탬탬버린), 형식 태그(asmr, mukbang), 시리즈 이름이다. 갤럭시·아이폰 같은 단어는 형식으로 쓴 채널에서만 빠지고 다른 채널에서는 남았다. -&gt; 의도한 대로 됐다.</p>
+<p>걸린 단어는 대부분 채널 이름(ytn, kbs, 탬탬버린), 형식 태그(asmr, mukbang), 시리즈 이름이다. 갤럭시·아이폰 같은 단어는 형식으로 쓴 채널에서만 빠지고 다른 채널에서는 남았다. -&#8288;&gt; 의도한 대로 됐다.</p>
 </div>
 </div>
 </div>
@@ -10788,7 +11292,7 @@ tokens 테이블 저장 완료
 <p>빨간 선(0) == 그 채널의 평소. 오른쪽은 평소보다 잘 된 영상, 왼쪽은 못 된 영상이다.</p>
 <ul>
 <li>네 분야 모두 0 근처에 가장 많다. 중앙값으로 나눴으니 당연하다.</li>
-<li>뉴스만 아주 넓게 퍼져 있다. 오른쪽 끝 4에 솟은 막대는 4보다 큰 값을 4에 모아서 생긴 것이다. -&gt; 평소의 16배(2⁴) 넘게 조회된 뉴스 영상이 300개가 넘는다는 뜻이다.</li>
+<li>뉴스만 아주 넓게 퍼져 있다. 오른쪽 끝 4에 솟은 막대는 4보다 큰 값을 4에 모아서 생긴 것이다. -&#8288;&gt; 평소의 16배(2⁴) 넘게 조회된 뉴스 영상이 300개가 넘는다는 뜻이다.</li>
 </ul>
 <h3 id="%EA%B7%B8%EB%A6%BC-2.-%EC%97%B0%EB%8F%84%EB%B3%84-%ED%8F%89%EA%B7%A0-%EC%96%B4%EA%B7%B8%EB%A1%9C-%EC%A7%80%EC%88%98">그림 2. 연도별 평균 어그로 지수<a class="anchor-link" href="#%EA%B7%B8%EB%A6%BC-2.-%EC%97%B0%EB%8F%84%EB%B3%84-%ED%8F%89%EA%B7%A0-%EC%96%B4%EA%B7%B8%EB%A1%9C-%EC%A7%80%EC%88%98">¶</a></h3>
 </div>
@@ -10835,7 +11339,7 @@ tokens 테이블 저장 완료
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <ul>
 <li>먹방·테크가 약 1.0, 게임·뉴스가 약 0.5로 분야끼리 두 배 가까이 차이 난다.</li>
-<li>연도별 변화는 0.1도 안 된다. -&gt; "어그로 제목이 해마다 심해진다"는 말은 이 데이터와는 맞지 않는다고 볼 수 있다.</li>
+<li>연도별 변화는 0.1도 안 된다. -&#8288;&gt; "어그로 제목이 해마다 심해진다"는 말은 이 데이터와는 맞지 않는다고 볼 수 있다.</li>
 </ul>
 <h3 id="%EA%B7%B8%EB%A6%BC-3.-%EB%B6%84%EC%95%BC%EB%B3%84-%EC%96%B4%EA%B7%B8%EB%A1%9C-%ED%8A%B9%EC%A7%95-%EC%82%AC%EC%9A%A9-%EB%B9%84%EC%9C%A8">그림 3. 분야별 어그로 특징 사용 비율<a class="anchor-link" href="#%EA%B7%B8%EB%A6%BC-3.-%EB%B6%84%EC%95%BC%EB%B3%84-%EC%96%B4%EA%B7%B8%EB%A1%9C-%ED%8A%B9%EC%A7%95-%EC%82%AC%EC%9A%A9-%EB%B9%84%EC%9C%A8">¶</a></h3>
 </div>
@@ -11051,11 +11555,11 @@ tokens 테이블 저장 완료
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <ul>
-<li>뉴스만 어그로 지수가 오를수록 올라간다 (0.12 -&gt; 0.33 -&gt; 0.54 -&gt; 1.04).</li>
-<li>게임·테크는 0 근처에서 평평하고, 먹방은 오히려 조금 내려간다 (0.17 -&gt; 0.05).</li>
+<li>뉴스만 어그로 지수가 오를수록 올라간다 (0.12 -&#8288;&gt; 0.33 -&#8288;&gt; 0.54 -&#8288;&gt; 1.04).</li>
+<li>게임·테크는 0 근처에서 평평하고, 먹방은 오히려 조금 내려간다 (0.17 -&#8288;&gt; 0.05).</li>
 <li>뉴스 3+는 31개뿐이라 신뢰구간이 넓다.</li>
 </ul>
-<p>주의할 점 : 어그로가 0인 뉴스도 0선이 아니라 0.12에 있다. 중앙값은 0이지만 평균은 크게 터진 영상 때문에 0보다 커진다. -&gt; 비교 기준은 0선이 아니라 어그로 0인 점이다.</p>
+<p>주의할 점 : 어그로가 0인 뉴스도 0선이 아니라 0.12에 있다. 중앙값은 0이지만 평균은 크게 터진 영상 때문에 0보다 커진다. -&#8288;&gt; 비교 기준은 0선이 아니라 어그로 0인 점이다.</p>
 <p>이게 우연인지는 다음 장에서 검정한다.</p>
 </div>
 </div>
@@ -11066,7 +11570,7 @@ tokens 테이블 저장 완료
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="5.-%EA%B0%80%EC%84%A4%EA%B2%80%EC%A0%95:-%EC%96%B4%EA%B7%B8%EB%A1%9C-%EC%A0%9C%EB%AA%A9%EC%9D%80-%ED%8F%89%EC%86%8C%EB%B3%B4%EB%8B%A4-%EC%9E%98-%EB%90%98%EB%82%98?-(RQ2)">5. 가설검정: 어그로 제목은 평소보다 잘 되나? (RQ2)<a class="anchor-link" href="#5.-%EA%B0%80%EC%84%A4%EA%B2%80%EC%A0%95:-%EC%96%B4%EA%B7%B8%EB%A1%9C-%EC%A0%9C%EB%AA%A9%EC%9D%80-%ED%8F%89%EC%86%8C%EB%B3%B4%EB%8B%A4-%EC%9E%98-%EB%90%98%EB%82%98?-(RQ2)">¶</a></h2><p>분야마다 어그로 지수가 0인 제목과 1 이상인 제목을 비교한다.</p>
+<h2 id="5.-%EA%B0%80%EC%84%A4%EA%B2%80%EC%A0%95:-%EC%96%B4%EA%B7%B8%EB%A1%9C-%EC%A0%9C%EB%AA%A9%EC%9D%80-%ED%8F%89%EC%86%8C%EB%B3%B4%EB%8B%A4-%EC%9E%98-%EB%90%98%EB%82%98?-(RQ2)">5. 가설검정: 어그로 제목은 평소보다 잘 되나? (RQ2)<a class="anchor-link" href="#5.-%EA%B0%80%EC%84%A4%EA%B2%80%EC%A0%95:-%EC%96%B4%EA%B7%B8%EB%A1%9C-%EC%A0%9C%EB%AA%A9%EC%9D%80-%ED%8F%89%EC%86%8C%EB%B3%B4%EB%8B%A4-%EC%9E%98-%EB%90%98%EB%82%98?-(RQ2)">¶</a></h2><p>분야마다 어그로 지수가 0인 제목과 1 이상인 제목을 비교한다. 순서는 Lecture 8에서 배운 가설검정 단계 그대로다 -&#8288;&gt; ① 귀무가설 ② 대립가설 ③ 유의수준 α ④ 검정 고르기 ⑤ 데이터 모으기 ⑥ 검정 통계량 계산 ⑦ p값을 α와 비교 ⑧ 결론. 검정은 Lecture 8의 표대로 평균 2개 비교는 t-검정, 비율 비교는 카이제곱으로 골랐다.</p>
 <ul>
 <li>H0 : 두 그룹의 평균 log2(상대 조회수)는 같다. H1 : 다르다. (α = 0.05)</li>
 <li><a href="https://en.wikipedia.org/wiki/Welch%27s_t-test">웰치 t-검정</a> : 평균을 비교한다. 두 그룹의 퍼진 정도가 달라도 쓸 수 있다.</li>
@@ -11215,11 +11719,11 @@ tokens 테이블 저장 완료
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <ul>
 <li>뉴스만 두 검정 모두 유의하다 (1.19배, t-검정 p &lt; 0.001, 카이제곱 p = 0.012). 게임·테크·먹방은 p가 0.27~0.99로 차이가 없다.</li>
-<li>그런데 뉴스도 '잘 됨 비율'은 48.5% -&gt; 52.2%로 3.7%p밖에 안 오른다.</li>
+<li>그런데 뉴스도 '잘 됨 비율'은 48.5% -&#8288;&gt; 52.2%로 3.7%p밖에 안 오른다.</li>
 </ul>
-<p>평균은 1.19배인데 비율은 거의 그대로다. -&gt; 어그로 제목이 전반적으로 조금씩 잘 되는 게 아니라 크게 터진 영상 중에 어그로 제목이 많다고 볼 수 있다.</p>
+<p>평균은 1.19배인데 비율은 거의 그대로다. -&#8288;&gt; 어그로 제목이 전반적으로 조금씩 잘 되는 게 아니라 크게 터진 영상 중에 어그로 제목이 많다고 볼 수 있다.</p>
 <p>(다만 이 검정에는 함정이 하나 있다. 뒤에서 다시 따져 본다.)</p>
-<h3 id="%ED%8A%B9%EC%A7%95-7%EA%B0%9C%EB%A5%BC-%ED%95%98%EB%82%98%EC%94%A9-%EA%B2%80%EC%A0%95">특징 7개를 하나씩 검정<a class="anchor-link" href="#%ED%8A%B9%EC%A7%95-7%EA%B0%9C%EB%A5%BC-%ED%95%98%EB%82%98%EC%94%A9-%EA%B2%80%EC%A0%95">¶</a></h3><p>특징 7개 × 분야 4개 = 28번 검정한다. 검정을 많이 하면 우연히 걸리는 결과가 생긴다 -&gt; 유의수준을 0.05 ÷ 28 ≈ 0.0018로 낮춘다 (<a href="https://en.wikipedia.org/wiki/Bonferroni_correction">본페로니 보정</a>).</p>
+<h3 id="%ED%8A%B9%EC%A7%95-7%EA%B0%9C%EB%A5%BC-%ED%95%98%EB%82%98%EC%94%A9-%EA%B2%80%EC%A0%95">특징 7개를 하나씩 검정<a class="anchor-link" href="#%ED%8A%B9%EC%A7%95-7%EA%B0%9C%EB%A5%BC-%ED%95%98%EB%82%98%EC%94%A9-%EA%B2%80%EC%A0%95">¶</a></h3><p>특징 7개 × 분야 4개 = 28번 검정한다. 검정을 많이 하면 우연히 걸리는 결과(Lecture 8의 1종 오류)가 쌓인다 -&#8288;&gt; 유의수준을 0.05 ÷ 28 ≈ 0.0018로 낮춘다 (<a href="https://en.wikipedia.org/wiki/Bonferroni_correction">본페로니 보정</a>).</p>
 <p>그리고 p값은 영상이 많으면 작은 차이에도 작아진다. 그래서 효과 크기 d(평균 차이 ÷ 분야 표준편차, 0.2면 작음, 0.5면 중간, <a href="https://en.wikipedia.org/wiki/Effect_size#Cohen%27s_d">Cohen's d</a>)도 같이 봤다.</p>
 </div>
 </div>
@@ -11673,7 +12177,7 @@ tokens 테이블 저장 완료
 <li>뉴스에서 가장 흔한 물음표(1,253개)와 느낌표(318개)는 효과가 없다.</li>
 <li>보정 전 기준(0.05)이었다면 유의했을 뉴스 자극 단어(p 0.008)와 먹방 물음표(p 0.003)는 기준을 넘지 못했다.</li>
 </ul>
-<h3 id="%EC%B1%84%EB%84%90%EB%B3%84%EB%A1%9C-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0-(%EA%B7%B8%EB%A6%BC-6)">채널별로 확인하기 (그림 6)<a class="anchor-link" href="#%EC%B1%84%EB%84%90%EB%B3%84%EB%A1%9C-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0-(%EA%B7%B8%EB%A6%BC-6)">¶</a></h3><p>뉴스의 효과가 채널 몇 개 때문일 수도 있다. -&gt; 채널마다 '어그로 1+ 평균 − 어그로 0 평균'을 따로 구했다. 양쪽 다 10개 이상인 채널만 비교한다.</p>
+<h3 id="%EC%B1%84%EB%84%90%EB%B3%84%EB%A1%9C-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0-(%EA%B7%B8%EB%A6%BC-6)">채널별로 확인하기 (그림 6)<a class="anchor-link" href="#%EC%B1%84%EB%84%90%EB%B3%84%EB%A1%9C-%ED%99%95%EC%9D%B8%ED%95%98%EA%B8%B0-(%EA%B7%B8%EB%A6%BC-6)">¶</a></h3><p>뉴스의 효과가 채널 몇 개 때문일 수도 있다. -&#8288;&gt; 채널마다 '어그로 1+ 평균 − 어그로 0 평균'을 따로 구했다. 양쪽 다 10개 이상인 채널만 비교한다.</p>
 <p><a href="https://en.wikipedia.org/wiki/Sign_test">부호검정</a> : 어그로와 관계가 없다면 채널마다 +가 나올지 −가 나올지는 동전 던지기처럼 반반이어야 한다. 12개 중 10개 이상이 +여야 유의하게 나온다. 계산은 SciPy의 <a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.binomtest.html"><code>binomtest</code></a>로 했다.</p>
 </div>
 </div>
@@ -11795,7 +12299,7 @@ tokens 테이블 저장 완료
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <ul>
-<li>뉴스 : 12개 중 +인 채널이 7개뿐이다 (부호검정 p = 0.77). 5개 정도는 +0.6~+1.0으로 크게 올랐지만 나머지는 0 근처이고 1개는 −1.0이다. -&gt; 영상 단위로는 유의해도 모든 뉴스 채널에서 통하는 건 아니다.</li>
+<li>뉴스 : 12개 중 +인 채널이 7개뿐이다 (부호검정 p = 0.77). 5개 정도는 +0.6~+1.0으로 크게 올랐지만 나머지는 0 근처이고 1개는 −1.0이다. -&#8288;&gt; 영상 단위로는 유의해도 모든 뉴스 채널에서 통하는 건 아니다.</li>
 <li>게임 : 점이 모두 0 근처에 모여 있다. "효과 없음"이 가장 분명하다.</li>
 <li>테크(10개)와 먹방(8개) : 어그로 0 제목이 10개도 안 되는 채널은 빠졌다. 그 채널은 어그로 표현이 형식처럼 붙어 있다는 뜻이다.</li>
 </ul>
@@ -11809,7 +12313,7 @@ tokens 테이블 저장 완료
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="%ED%95%A8%EC%A0%95:-%EC%98%81%EC%83%81-16,391%EA%B0%9C%EB%8A%94-%EC%84%9C%EB%A1%9C-%EB%8F%85%EB%A6%BD%EC%9D%B4-%EC%95%84%EB%8B%88%EB%8B%A4">함정: 영상 16,391개는 서로 독립이 아니다<a class="anchor-link" href="#%ED%95%A8%EC%A0%95:-%EC%98%81%EC%83%81-16,391%EA%B0%9C%EB%8A%94-%EC%84%9C%EB%A1%9C-%EB%8F%85%EB%A6%BD%EC%9D%B4-%EC%95%84%EB%8B%88%EB%8B%A4">¶</a></h3><p>지금까지의 t-검정은 영상 하나하나를 서로 독립인 관찰로 봤다. 그런데 그림 6을 보면 같은 채널의 영상은 서로 닮았다. 같은 사람이 같은 스타일로 제목을 짓고 같은 구독자가 본다.</p>
-<p>비유하자면 학교 48곳에서 학생 16,000명을 조사했는데 학교마다 분위기가 완전히 다른 경우다. 학생 수는 많아 보여도 "다른 학교에도 통하는가"에 대한 정보는 학교 수(여기서는 분야당 채널 12개)에 훨씬 가깝다. -&gt; 이걸 무시하면 p값이 실제보다 훨씬 작게 나온다.</p>
+<p>비유하자면 학교 48곳에서 학생 16,000명을 조사했는데 학교마다 분위기가 완전히 다른 경우다. 학생 수는 많아 보여도 "다른 학교에도 통하는가"에 대한 정보는 학교 수(여기서는 분야당 채널 12개)에 훨씬 가깝다. -&#8288;&gt; 이걸 무시하면 p값이 실제보다 훨씬 작게 나온다.</p>
 <p>그래서 같은 질문을 세 가지 방법으로 다시 물어봤다. 세 방법은 서로 다른 질문에 답한다.</p>
 <table>
 <thead>
@@ -11828,12 +12332,12 @@ tokens 테이블 저장 완료
 <tr>
 <td>②</td>
 <td>채널 안 <a href="https://en.wikipedia.org/wiki/Permutation_test">순열검정</a></td>
-<td>같은 채널·같은 해 안에서 어그로 표시를 무작위로 섞으면, 지금만큼 큰 차이가 우연히 나올까? -&gt; "적어도 어떤 채널 안에서는 차이가 있나?"</td>
+<td>같은 채널·같은 해 안에서 어그로 표시를 무작위로 섞으면, 지금만큼 큰 차이가 우연히 나올까? -&#8288;&gt; "적어도 어떤 채널 안에서는 차이가 있나?"</td>
 </tr>
 <tr>
 <td>③</td>
 <td><a href="https://en.wikipedia.org/wiki/Fixed_effects_model">고정효과</a> + <a href="https://escholarship.org/uc/item/1jq5d0pq">클러스터 표준오차</a></td>
-<td>같은 채널·같은 해끼리만 비교하고 오차를 채널 단위로 계산 -&gt; "<strong>처음 보는 채널에도 통하는 평균 효과인가?</strong>"</td>
+<td>같은 채널·같은 해끼리만 비교하고 오차를 채널 단위로 계산 -&#8288;&gt; "<strong>처음 보는 채널에도 통하는 평균 효과인가?</strong>"</td>
 </tr>
 </tbody>
 </table>
@@ -11992,7 +12496,7 @@ tokens 테이블 저장 완료
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <ul>
 <li>뉴스는 ①과 ②에서는 유의하지만 ③에서는 아니다 (p = 0.14, 95% 신뢰구간 −7% ~ +60%). 어그로 제목이 잘 된 채널이 분명 있지만(②), 이걸 뉴스 채널 전반의 평균 효과라고 말할 근거는 부족하다(③). 그림 6에서 본 대로 효과가 채널마다 너무 다르기 때문이다.</li>
-<li>게임·테크·먹방은 세 방법 모두 유의하지 않다. 이제 ③의 신뢰구간 덕분에 "효과가 없다"를 더 정확하게 말할 수 있다 -&gt; 효과가 있더라도 대략 ±10% 안팎이다.</li>
+<li>게임·테크·먹방은 세 방법 모두 유의하지 않다. 이제 ③의 신뢰구간 덕분에 "효과가 없다"를 더 정확하게 말할 수 있다 -&#8288;&gt; 효과가 있더라도 대략 ±10% 안팎이다.</li>
 </ul>
 <p>p값이 크다고 "효과가 0"이라는 뜻은 아니다. 신뢰구간 == "데이터와 어울리는 효과의 범위"다. 게임의 −8% ~ +8%는 "있어도 작다", 뉴스의 −7% ~ +60%는 "정말 모른다"로 읽어야 한다.</p>
 <h3 id="%EA%B7%B8%EB%A6%BC-7.-%EC%98%81%EC%83%81-%EB%8B%A8%EC%9C%84-vs-%EC%B1%84%EB%84%90-%EA%B3%A0%EB%A0%A4">그림 7. 영상 단위 vs 채널 고려<a class="anchor-link" href="#%EA%B7%B8%EB%A6%BC-7.-%EC%98%81%EC%83%81-%EB%8B%A8%EC%9C%84-vs-%EC%B1%84%EB%84%90-%EA%B3%A0%EB%A0%A4">¶</a></h3>
@@ -12059,7 +12563,7 @@ tokens 테이블 저장 완료
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>회색(영상 단위)으로 보면 뉴스만 0을 확실히 넘는다. 빨간색(채널 고려)으로 보면 뉴스의 구간이 크게 넓어져서 0을 포함하고, 나머지 세 분야는 0 근처의 좁은 구간에 머문다.</p>
-<p>-&gt; 같은 데이터라도 무엇을 독립 단위로 보느냐에 따라 결론이 달라진다.</p>
+<p>-&#8288;&gt; 같은 데이터라도 무엇을 독립 단위로 보느냐에 따라 결론이 달라진다.</p>
 <h3 id="%ED%8A%B9%EC%A7%95%EB%B3%84%EB%A1%9C-%EB%8B%A4%EC%8B%9C:-%EC%B1%84%EB%84%90%EC%9D%84-%EA%B3%A0%EB%A0%A4%ED%95%98%EB%A9%B4">특징별로 다시: 채널을 고려하면<a class="anchor-link" href="#%ED%8A%B9%EC%A7%95%EB%B3%84%EB%A1%9C-%EB%8B%A4%EC%8B%9C:-%EC%B1%84%EB%84%90%EC%9D%84-%EA%B3%A0%EB%A0%A4%ED%95%98%EB%A9%B4">¶</a></h3><p>앞에서 본페로니 보정을 통과한 특징 3개(뉴스 낚시 괄호·이모지, 게임 숫자·순위)가 채널을 고려해도 남는지 다시 검정했다. (나머지 특징도 같이 돌렸다)</p>
 </div>
 </div>
@@ -12199,7 +12703,7 @@ tokens 테이블 저장 완료
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>채널을 고려하면 28개 중 본페로니 기준을 통과하는 특징은 하나도 없다. 그나마 p가 작은 뉴스 이모지와 낚시 괄호는 쓴 채널이 4개, 9개뿐이고(그마저도 대부분이 한두 채널), 게임 숫자·순위도 p = 0.01 수준이다. -&gt; 영상 단위에서 "유의"했던 결과들은 사실 몇몇 채널의 이야기였다고 볼 수 있다.</p>
+<p>채널을 고려하면 28개 중 본페로니 기준을 통과하는 특징은 하나도 없다. 그나마 p가 작은 뉴스 이모지와 낚시 괄호는 쓴 채널이 4개, 9개뿐이고(그마저도 대부분이 한두 채널), 게임 숫자·순위도 p = 0.01 수준이다. -&#8288;&gt; 영상 단위에서 "유의"했던 결과들은 사실 몇몇 채널의 이야기였다고 볼 수 있다.</p>
 <h3 id="%EB%89%B4%EC%8A%A4:-%EC%96%B4%EB%8A%90-%EC%B1%84%EB%84%90%EC%9D%B4-%ED%9A%A8%EA%B3%BC%EB%A5%BC-%EB%A7%8C%EB%93%9C%EB%82%98">뉴스: 어느 채널이 효과를 만드나<a class="anchor-link" href="#%EB%89%B4%EC%8A%A4:-%EC%96%B4%EB%8A%90-%EC%B1%84%EB%84%90%EC%9D%B4-%ED%9A%A8%EA%B3%BC%EB%A5%BC-%EB%A7%8C%EB%93%9C%EB%82%98">¶</a></h3>
 </div>
 </div>
@@ -12485,7 +12989,7 @@ tokens 테이블 저장 완료
 <p>낚시 괄호 제목 100개 중 70개가 채널A이고, 이모지 제목 154개 중 117개(76%)가 14F와 TV조선이다.</p>
 </li>
 <li><p>가장 잘 된 8개 중 6개가 채널A의 [속보]·[단독]이다. (평소의 52~167배)</p>
-<p>이란 공격, 북한 침범 같은 큰 사건이다. 그러면 괄호 때문일까, 사건이 커서일까, 아니면 영상 형식이 달라서일까? -&gt; 아래에서 차례로 확인했다.</p>
+<p>이란 공격, 북한 침범 같은 큰 사건이다. 그러면 괄호 때문일까, 사건이 커서일까, 아니면 영상 형식이 달라서일까? -&#8288;&gt; 아래에서 차례로 확인했다.</p>
 </li>
 <li><p>같은 방송사 뉴스여도 반대로 나온다.</p>
 <p>연합뉴스TV(+0.97)와 KBS(+0.78)는 이모지·괄호가 거의 없는데도 차이가 크고, MBC는 −1.02다.</p>
@@ -12717,8 +13221,8 @@ tokens 테이블 저장 완료
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>결과는 1.06배, p = 0.16으로 유의하지 않다. -&gt; 물음표·느낌표 같은 흔한 기호만으로는 뉴스에서도 차이가 없다.</p>
-<h3 id="%EC%A3%BC%EC%A0%9C%EB%A5%BC-%ED%86%B5%EC%A0%9C%ED%95%98%EB%A9%B4?-Double-ML">주제를 통제하면? Double ML<a class="anchor-link" href="#%EC%A3%BC%EC%A0%9C%EB%A5%BC-%ED%86%B5%EC%A0%9C%ED%95%98%EB%A9%B4?-Double-ML">¶</a></h3><p>남은 의심은 주제다. 큰 사건을 다룬 영상이 제목도 자극적이고 조회수도 높다면 어그로가 아니라 주제가 조회수를 만든 것이다. -&gt; "같은 내용의 제목끼리 비교했을 때도 어그로 효과가 남는가"를 봐야 한다.</p>
+<p>결과는 1.06배, p = 0.16으로 유의하지 않다. -&#8288;&gt; 물음표·느낌표 같은 흔한 기호만으로는 뉴스에서도 차이가 없다.</p>
+<h3 id="%EC%A3%BC%EC%A0%9C%EB%A5%BC-%ED%86%B5%EC%A0%9C%ED%95%98%EB%A9%B4?-Double-ML">주제를 통제하면? Double ML<a class="anchor-link" href="#%EC%A3%BC%EC%A0%9C%EB%A5%BC-%ED%86%B5%EC%A0%9C%ED%95%98%EB%A9%B4?-Double-ML">¶</a></h3><p>남은 의심은 주제다. 큰 사건을 다룬 영상이 제목도 자극적이고 조회수도 높다면 어그로가 아니라 주제가 조회수를 만든 것이다. -&#8288;&gt; "같은 내용의 제목끼리 비교했을 때도 어그로 효과가 남는가"를 봐야 한다.</p>
 <p><a href="https://arxiv.org/abs/1608.00060">Double ML</a>(Chernozhukov 외, 2018)은 이걸 머신러닝으로 한다. 아이디어는 간단하다.</p>
 <ol>
 <li>제목 내용(어그로 표현을 뺀 단어의 TF-IDF)과 채널·연도로 조회수를 예측하고, 예측이 못 맞힌 나머지(잔차)를 구한다.</li>
@@ -12888,9 +13392,9 @@ tokens 테이블 저장 완료
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <ul>
-<li>뉴스의 어그로 효과는 내용을 통제하면 1.19배 -&gt; 1.13배로 줄고 유의하지 않다 (p = 0.17). -&gt; 일부는 주제 때문이었다.</li>
-<li>게임·테크·먹방은 여전히 1.00배 안팎이다. 게임의 숫자·순위도 1.28배 -&gt; 1.12배로 줄고 유의하지 않다.</li>
-<li>뉴스의 낚시 괄호(약 2.5배)와 이모지(약 2.3배)는 내용을 통제해도 남는다. -&gt; "큰 사건 단어" 때문만은 아니다. 다만 위에서 본 대로 이 효과는 채널A·TV조선·14F의 모음·시리즈 형식에 몰려 있다. 그래서 다른 채널이 괄호나 이모지를 붙인다고 같은 효과가 날 거라고 보기는 어렵다.</li>
+<li>뉴스의 어그로 효과는 내용을 통제하면 1.19배 -&#8288;&gt; 1.13배로 줄고 유의하지 않다 (p = 0.17). -&#8288;&gt; 일부는 주제 때문이었다.</li>
+<li>게임·테크·먹방은 여전히 1.00배 안팎이다. 게임의 숫자·순위도 1.28배 -&#8288;&gt; 1.12배로 줄고 유의하지 않다.</li>
+<li>뉴스의 낚시 괄호(약 2.5배)와 이모지(약 2.3배)는 내용을 통제해도 남는다. -&#8288;&gt; "큰 사건 단어" 때문만은 아니다. 다만 위에서 본 대로 이 효과는 채널A·TV조선·14F의 모음·시리즈 형식에 몰려 있다. 그래서 다른 채널이 괄호나 이모지를 붙인다고 같은 효과가 날 거라고 보기는 어렵다.</li>
 <li>한계 : 단어로 표현되지 않는 사건의 크기나 썸네일은 통제하지 못했다.</li>
 </ul>
 <h3 id="%EA%B2%B0%EB%A1%A0%EC%9D%B4-%EB%B6%84%EC%84%9D-%EC%84%A0%ED%83%9D%EC%97%90-%ED%9D%94%EB%93%A4%EB%A6%AC%EC%A7%80-%EC%95%8A%EB%82%98:-%EB%AA%85%EC%84%B8-%EA%B3%A1%EC%84%A0">결론이 분석 선택에 흔들리지 않나: 명세 곡선<a class="anchor-link" href="#%EA%B2%B0%EB%A1%A0%EC%9D%B4-%EB%B6%84%EC%84%9D-%EC%84%A0%ED%83%9D%EC%97%90-%ED%9D%94%EB%93%A4%EB%A6%AC%EC%A7%80-%EC%95%8A%EB%82%98:-%EB%AA%85%EC%84%B8-%EA%B3%A1%EC%84%A0">¶</a></h3><p>지금까지 여러 선택을 했다. 결과 변수를 log로 쓸지, 어그로를 몇 개부터 셀지, 어떤 영상을 뺄지 같은 것들이다. 선택이 달랐다면 결론도 달라졌을까? (이렇게 여러 갈림길 중 하나만 골라 보고하는 문제를 "<a href="https://en.wikipedia.org/wiki/Forking_paths_problem">갈림길의 정원</a>"이라고 한다.)</p>
@@ -13094,10 +13598,10 @@ tokens 테이블 저장 완료
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <ul>
-<li>뉴스 : 54개 중 대부분이 양수지만 유의한 조합은 하나도 없다. -&gt; "약간 좋을 수도 있지만 확실하지 않다"는 결론이 어떤 선택에서도 유지된다.</li>
+<li>뉴스 : 54개 중 대부분이 양수지만 유의한 조합은 하나도 없다. -&#8288;&gt; "약간 좋을 수도 있지만 확실하지 않다"는 결론이 어떤 선택에서도 유지된다.</li>
 <li>게임 : 0을 중심으로 양쪽에 고르게 퍼져 있다. 효과가 없다는 결론이 가장 분명하다.</li>
 <li>먹방 : 대부분 음수지만 유의하지 않다.</li>
-<li>테크 : 빨간 점이 전부 "어그로 2개 이상" 조합에 몰려 있다 (아래 줄무늬를 보면 보인다). -&gt; 어그로를 하나 쓰는 건 차이가 없지만 여러 개를 겹치면 일관되게 손해다.</li>
+<li>테크 : 빨간 점이 전부 "어그로 2개 이상" 조합에 몰려 있다 (아래 줄무늬를 보면 보인다). -&#8288;&gt; 어그로를 하나 쓰는 건 차이가 없지만 여러 개를 겹치면 일관되게 손해다.</li>
 </ul>
 <p>테크의 "2개 이상" 효과를 직접 확인해 봤다.</p>
 </div>
@@ -13142,7 +13646,7 @@ tokens 테이블 저장 완료
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>테크에서 어그로를 2개 이상 겹친 제목은 같은 채널의 다른 제목보다 약 7% 덜 됐다 (95% 신뢰구간 −11% ~ −2%). 처음 세운 "테크에서는 역효과" 가설이 작게나마 맞은 셈이다.</p>
-<p>다만 여러 정의를 시도해서 찾은 결과라 우연일 가능성을 완전히 배제할 수는 없다. -&gt; 새 데이터로 다시 확인해야 할 탐색적 발견으로 남긴다.</p>
+<p>다만 여러 정의를 시도해서 찾은 결과라 우연일 가능성을 완전히 배제할 수는 없다. -&#8288;&gt; 새 데이터로 다시 확인해야 할 탐색적 발견으로 남긴다.</p>
 <blockquote>
 <p><strong>RQ2 결론</strong></p>
 <ul>
@@ -13150,7 +13654,7 @@ tokens 테이블 저장 완료
 <li>하지만 같은 채널의 영상은 서로 닮았다. 채널을 고려하면 뉴스도 95% 신뢰구간이 −7% ~ +60%로 0을 포함한다. 효과는 채널A의 [속보] 모음 영상, TV조선·14F의 시리즈처럼 특정 채널의 특정 형식에서 나왔고, 제목 내용을 통제하면 더 줄어든다.</li>
 <li>게임·테크·먹방은 어그로 효과가 있더라도 ±10% 안팎이다. 테크에서는 어그로를 2개 이상 겹치면 약 7% 손해였다.</li>
 <li>이 결론은 분석 선택을 54가지로 바꿔도 유지됐다.</li>
-<li>평균만 보면 속는다 -&gt; 그룹별로 쪼개 보고, 무엇이 독립 단위인지 따져야 한다.</li>
+<li>평균만 보면 속는다 -&#8288;&gt; 그룹별로 쪼개 보고, 무엇이 독립 단위인지 따져야 한다.</li>
 </ul>
 </blockquote>
 </div>
@@ -13164,11 +13668,11 @@ tokens 테이블 저장 완료
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="6.-%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D:-%EC%A0%9C%EB%AA%A9%EB%A7%8C-%EB%B3%B4%EA%B3%A0-%EB%A7%9E%ED%9E%90-%EC%88%98-%EC%9E%88%EB%82%98?-(RQ3)">6. 머신러닝: 제목만 보고 맞힐 수 있나? (RQ3)<a class="anchor-link" href="#6.-%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D:-%EC%A0%9C%EB%AA%A9%EB%A7%8C-%EB%B3%B4%EA%B3%A0-%EB%A7%9E%ED%9E%90-%EC%88%98-%EC%9E%88%EB%82%98?-(RQ3)">¶</a></h2><ul>
 <li>맞힐 것 : <code>above</code> (평소보다 잘 됨 = 1). 절반이 1이라 찍으면 50%다.</li>
-<li>입력 : 제목 단어의 TF-IDF + 어그로 특징 7개. <a href="https://scikit-learn.org/stable/modules/feature_extraction.html#tfidf-term-weighting">TF-IDF</a>는 "이 제목에는 자주 나오고 다른 제목에는 드문 단어"일수록 큰 점수를 준다. 두 단어 묶음(<code>ngram_range=(1, 2)</code>)도 쓰고, 5번 이상 나온 단어만 쓴다.</li>
-<li>모델 : <a href="https://scikit-learn.org/stable/modules/naive_bayes.html">나이브 베이즈</a>(기준선), <a href="https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression">로지스틱 회귀</a>(해석용), <a href="https://scikit-learn.org/stable/modules/ensemble.html">랜덤 포레스트</a></li>
+<li>입력 : 제목 단어의 TF-IDF + 어그로 특징 7개 (TF-IDF는 Lecture 9·Practice 07). <a href="https://scikit-learn.org/stable/modules/feature_extraction.html#tfidf-term-weighting">TF-IDF</a>는 "이 제목에는 자주 나오고 다른 제목에는 드문 단어"일수록 큰 점수를 준다. 두 단어 묶음(<code>ngram_range=(1, 2)</code>)도 쓰고, 5번 이상 나온 단어만 쓴다.</li>
+<li>모델 : <a href="https://scikit-learn.org/stable/modules/naive_bayes.html">나이브 베이즈</a>(기준선, Practice 07), <a href="https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression">로지스틱 회귀</a>(해석용), <a href="https://scikit-learn.org/stable/modules/ensemble.html">랜덤 포레스트</a> (Practice 08)</li>
 <li>검증 두 가지 (분야마다 따로)<ul>
-<li>시간 나누기 : 업로드 순으로 옛날 80%로 배우고 최근 20%로 시험한다 -&gt; "앞으로 올릴 제목"에도 통하나?</li>
-<li>채널 나누기 : 채널 9개로 배우고 처음 보는 채널 3개로 시험한다. 4번 돌려 평균을 낸다 (<a href="https://scikit-learn.org/stable/modules/cross_validation.html#group-k-fold">GroupKFold</a>, Practice 08 방식) -&gt; "다른 채널"에도 통하나?</li>
+<li>시간 나누기 : 업로드 순으로 옛날 80%로 배우고 최근 20%로 시험한다 -&#8288;&gt; "앞으로 올릴 제목"에도 통하나?</li>
+<li>채널 나누기 : 채널 9개로 배우고 처음 보는 채널 3개로 시험한다. 4번 돌려 평균을 낸다 (<a href="https://scikit-learn.org/stable/modules/cross_validation.html#group-k-fold">GroupKFold</a>, Practice 08 방식) -&#8288;&gt; "다른 채널"에도 통하나?</li>
 </ul>
 </li>
 <li>지표 : 정확도와 AUC. AUC == 모델이 잘 된 영상과 못 된 영상을 구별하는 능력. 0.5는 동전 던지기, 1.0은 완벽이다. (그림으로 이해하려면 <a href="https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc?hl=ko">Google ML 단기집중과정의 ROC와 AUC</a>를 보면 좋다.)</li>
@@ -13407,7 +13911,7 @@ tokens 테이블 저장 완료
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <ul>
 <li>네 분야 모두 동전 던지기보다는 잘 맞힌다. 뉴스가 가장 높다 (AUC 약 0.66, 정확도 약 61%로 시험 데이터의 잘 됨 비율 51%보다 10%p 높다).</li>
-<li>세 모델의 차이는 0.03 안쪽이다. -&gt; 모델을 바꿔도 나아지지 않는다. 한계는 모델이 아니라 '제목'이라는 정보 자체에 있다고 생각한다.</li>
+<li>세 모델의 차이는 0.03 안쪽이다. -&#8288;&gt; 모델을 바꿔도 나아지지 않는다. 한계는 모델이 아니라 '제목'이라는 정보 자체에 있다고 생각한다.</li>
 </ul>
 <h3 id="%EA%B2%80%EC%A6%9D-2:-%EC%B1%84%EB%84%90%EB%A1%9C-%EB%82%98%EB%88%84%EA%B8%B0">검증 2: 채널로 나누기<a class="anchor-link" href="#%EA%B2%80%EC%A6%9D-2:-%EC%B1%84%EB%84%90%EB%A1%9C-%EB%82%98%EB%88%84%EA%B8%B0">¶</a></h3>
 </div>
@@ -13420,7 +13924,7 @@ tokens 테이블 저장 완료
 <div class="jp-InputArea jp-Cell-inputArea">
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 채널 나누기: 채널 단위 4겹 교차검증 (GroupKFold) -&gt; 시험 채널의 영상은 학습에 안 쓰임</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="c1"># 채널 나누기: 채널 단위 4겹 교차검증 (GroupKFold) -&#8288;&gt; 시험 채널의 영상은 학습에 안 쓰임</span>
 <span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
 <span class="k">for</span> <span class="n">field</span> <span class="ow">in</span> <span class="n">FIELDS</span><span class="p">:</span>
     <span class="n">d</span> <span class="o">=</span> <span class="n">videos</span><span class="p">[</span><span class="n">videos</span><span class="p">[</span><span class="s2">"분야"</span><span class="p">]</span> <span class="o">==</span> <span class="n">field</span><span class="p">]</span>
@@ -13546,7 +14050,7 @@ tokens 테이블 저장 완료
 <li>처음 보는 채널에서는 떨어진다. 특히 게임은 약 0.51로 거의 동전 던지기다. 게임 채널마다 다루는 게임과 시리즈가 달라서 한 채널에서 배운 단어가 다른 채널에는 쓸모가 없다.</li>
 <li>테크만 두 검증의 AUC가 같다 (약 0.565). 아이폰·갤럭시 같은 제품 이름은 어느 테크 채널이든 똑같이 쓰기 때문이다.</li>
 </ul>
-<h3 id="%EB%AA%A8%EB%8D%B8%EC%9D%80-%EB%AC%B4%EC%97%87%EC%9C%BC%EB%A1%9C-%EB%A7%9E%ED%98%94%EB%82%98:-%EC%96%B4%EA%B7%B8%EB%A1%9C-%EA%B8%B0%ED%98%B8-vs-%EB%8B%A8%EC%96%B4">모델은 무엇으로 맞혔나: 어그로 기호 vs 단어<a class="anchor-link" href="#%EB%AA%A8%EB%8D%B8%EC%9D%80-%EB%AC%B4%EC%97%87%EC%9C%BC%EB%A1%9C-%EB%A7%9E%ED%98%94%EB%82%98:-%EC%96%B4%EA%B7%B8%EB%A1%9C-%EA%B8%B0%ED%98%B8-vs-%EB%8B%A8%EC%96%B4">¶</a></h3><p>이상한 점이 하나 있다. 통계에서는 게임·테크·먹방에 어그로 효과가 없었는데 ML은 0.5보다 잘 맞힌다. -&gt; 로지스틱 회귀의 입력을 "어그로 특징만", "단어만", "둘 다"로 나눠서 비교했다.</p>
+<h3 id="%EB%AA%A8%EB%8D%B8%EC%9D%80-%EB%AC%B4%EC%97%87%EC%9C%BC%EB%A1%9C-%EB%A7%9E%ED%98%94%EB%82%98:-%EC%96%B4%EA%B7%B8%EB%A1%9C-%EA%B8%B0%ED%98%B8-vs-%EB%8B%A8%EC%96%B4">모델은 무엇으로 맞혔나: 어그로 기호 vs 단어<a class="anchor-link" href="#%EB%AA%A8%EB%8D%B8%EC%9D%80-%EB%AC%B4%EC%97%87%EC%9C%BC%EB%A1%9C-%EB%A7%9E%ED%98%94%EB%82%98:-%EC%96%B4%EA%B7%B8%EB%A1%9C-%EA%B8%B0%ED%98%B8-vs-%EB%8B%A8%EC%96%B4">¶</a></h3><p>이상한 점이 하나 있다. 통계에서는 게임·테크·먹방에 어그로 효과가 없었는데 ML은 0.5보다 잘 맞힌다. -&#8288;&gt; 로지스틱 회귀의 입력을 "어그로 특징만", "단어만", "둘 다"로 나눠서 비교했다.</p>
 </div>
 </div>
 </div>
@@ -13720,7 +14224,7 @@ tokens 테이블 저장 완료
 <li>단어만 넣어도 둘 다 넣은 것과 거의 같다 (차이 0.014 이하).</li>
 </ul>
 <blockquote>
-<p><strong>모델은 어그로 기호가 아니라 제목의 내용으로 맞혔다.</strong> -&gt; 이 프로젝트의 핵심 결론 : 제목은 기호보다 "무엇을 다루는지"가 중요하다.</p>
+<p><strong>모델은 어그로 기호가 아니라 제목의 내용으로 맞혔다.</strong> -&#8288;&gt; 이 프로젝트의 핵심 결론 : 제목은 기호보다 "무엇을 다루는지"가 중요하다.</p>
 </blockquote>
 <h3 id="%EB%AA%A8%EB%8D%B8%EC%9D%B4-%EB%B0%B0%EC%9A%B4-%EB%8B%A8%EC%96%B4">모델이 배운 단어<a class="anchor-link" href="#%EB%AA%A8%EB%8D%B8%EC%9D%B4-%EB%B0%B0%EC%9A%B4-%EB%8B%A8%EC%96%B4">¶</a></h3><p>로지스틱 회귀는 단어마다 가중치(계수)를 준다. +면 '잘 됨' 쪽, −면 '못 됨' 쪽이다. 여기서는 점수가 아니라 해석이 목적이라 분야 데이터 전체로 학습했다.</p>
 </div>
@@ -14056,7 +14560,7 @@ tokens 테이블 저장 완료
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.metrics</span><span class="w"> </span><span class="kn">import</span> <span class="n">r2_score</span>
 
-<span class="c1"># 단어 TF-IDF로 log2(상대 조회수) 자체를 예측 -&gt; 시간 나누기 R², 채널 나누기 R²</span>
+<span class="c1"># 단어 TF-IDF로 log2(상대 조회수) 자체를 예측 -&#8288;&gt; 시간 나누기 R², 채널 나누기 R²</span>
 <span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
 <span class="k">for</span> <span class="n">field</span> <span class="ow">in</span> <span class="n">FIELDS</span><span class="p">:</span>
     <span class="n">d</span> <span class="o">=</span> <span class="n">videos</span><span class="p">[</span><span class="n">videos</span><span class="p">[</span><span class="s2">"분야"</span><span class="p">]</span> <span class="o">==</span> <span class="n">field</span><span class="p">]</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"published_at"</span><span class="p">)</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
@@ -14142,7 +14646,7 @@ tokens 테이블 저장 완료
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>제목은 같은 채널의 앞으로 올릴 영상에 대해서도 상대 조회수 변동의 <strong>많아야 8%</strong>(뉴스)만 설명한다. 처음 보는 채널에서는 0에 가깝거나 음수다.</p>
-<p>분류 AUC가 0.6 안팎인데 R²가 이렇게 낮은 건 모순이 아니다. -&gt; "평소보다 잘 될지 아닐지"의 방향은 조금 맞혀도, 몇 배나 잘 될지는 거의 못 맞힌다는 뜻이다.</p>
+<p>분류 AUC가 0.6 안팎인데 R²가 이렇게 낮은 건 모순이 아니다. -&#8288;&gt; "평소보다 잘 될지 아닐지"의 방향은 조금 맞혀도, 몇 배나 잘 될지는 거의 못 맞힌다는 뜻이다.</p>
 <blockquote>
 <p>조회수의 나머지 90% 이상은 제목 밖에 있다고 볼 수 있다. 썸네일, 주제를 고른 타이밍, 추천 알고리즘, 그날의 뉴스 같은 것들이다.</p>
 </blockquote>
@@ -14334,7 +14838,7 @@ tokens 테이블 저장 완료
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>모델이 "잘 될 것"으로 본 제목은 주로 새 기기의 실물·사용기(갤럭시 S26 울트라, 아이폰 17e, 아이폰 에어)였고, "못 될 것"으로 본 제목은 루머 정리, 핫딜, 스마트 홈 기기였다.</p>
-<p>그런데 실제 결과를 보면 모델이 가장 확신한 제목도 자주 틀린다. "못 될 것"으로 본 5개 중 4개가 실제로는 잘 됐다. -&gt; AUC 0.56이 실제로는 이런 모습이다. 제목만으로는 한계가 분명하다.</p>
+<p>그런데 실제 결과를 보면 모델이 가장 확신한 제목도 자주 틀린다. "못 될 것"으로 본 5개 중 4개가 실제로는 잘 됐다. -&#8288;&gt; AUC 0.56이 실제로는 이런 모습이다. 제목만으로는 한계가 분명하다.</p>
 </div>
 </div>
 </div>
@@ -14420,7 +14924,7 @@ tokens 테이블 저장 완료
 </tr>
 </tbody>
 </table>
-<p>처음에는 "뉴스에서는 통하고 테크에서는 역효과"일 거라고 예상했다. 결과를 보면 뉴스의 효과는 특정 채널의 형식 이야기였고, 테크는 어그로를 하나 쓰는 정도로는 차이가 없었지만 여러 개를 겹치면 약간 손해였다. -&gt; 예상은 방향만 맞았고 크기는 훨씬 작았다.</p>
+<p>처음에는 "뉴스에서는 통하고 테크에서는 역효과"일 거라고 예상했다. 결과를 보면 뉴스의 효과는 특정 채널의 형식 이야기였고, 테크는 어그로를 하나 쓰는 정도로는 차이가 없었지만 여러 개를 겹치면 약간 손해였다. -&#8288;&gt; 예상은 방향만 맞았고 크기는 훨씬 작았다.</p>
 <h2 id="8.-%EB%B6%84%EC%95%BC%EB%B3%84-%EC%A0%9C%EB%AA%A9-%EA%B0%80%EC%9D%B4%EB%93%9C">8. 분야별 제목 가이드<a class="anchor-link" href="#8.-%EB%B6%84%EC%95%BC%EB%B3%84-%EC%A0%9C%EB%AA%A9-%EA%B0%80%EC%9D%B4%EB%93%9C">¶</a></h2><p>모두 상관관계라서 "이렇게 하면 잘 된다"가 아니라 "이런 제목이 잘 된 경우가 많았다"로 읽어야 한다.</p>
 <p><strong>공통</strong></p>
 <ol>
@@ -14437,7 +14941,7 @@ tokens 테이블 저장 완료
 <p><strong>뉴스</strong> : [속보]·[단독]이 통한 건 특정 채널의 속보 모음 영상이었다. 다른 채널이 괄호를 따라 붙인다고 같은 효과를 기대하기는 어렵다. 같은 어그로도 채널에 따라 반대로 나온다.</p>
 <p><strong>게임</strong> : 어떤 게임을 다루는지가 핵심이다. 순위형 제목("TOP 10", "1위")은 영상 단위로는 1.3배였지만 채널을 고려하면 확실하지 않다.</p>
 <p><strong>테크</strong> : 대표 기기를 앞세운 제목이 주변기기보다 잘 됐고, 이 패턴은 처음 보는 채널에도 통했다. 어그로 표현을 2개 이상 겹치는 건 피하는 게 낫다 (약 −7%).</p>
-<p><strong>먹방</strong> : 이모지·느낌표는 효과가 없었다. -&gt; "대형", "도전", "시장" 같은 내용으로 끌어야 한다.</p>
+<p><strong>먹방</strong> : 이모지·느낌표는 효과가 없었다. -&#8288;&gt; "대형", "도전", "시장" 같은 내용으로 끌어야 한다.</p>
 <p><strong>시청자에게</strong> : 어그로 기호가 많다고 더 인기 있는 영상이라는 신호는 아니다.</p>
 <h3 id="%EC%A7%81%EC%A0%91-%ED%95%B4-%EB%B3%B4%EA%B8%B0:-%EC%A0%9C%EB%AA%A9-%EC%96%B4%EA%B7%B8%EB%A1%9C-%EC%B8%A1%EC%A0%95%EA%B8%B0">직접 해 보기: 제목 어그로 측정기<a class="anchor-link" href="#%EC%A7%81%EC%A0%91-%ED%95%B4-%EB%B3%B4%EA%B8%B0:-%EC%A0%9C%EB%AA%A9-%EC%96%B4%EA%B7%B8%EB%A1%9C-%EC%B8%A1%EC%A0%95%EA%B8%B0">¶</a></h3><p>아래 칸에 제목을 넣고 분야를 고르면, 제목에 들어 있는 어그로 특징과 그 분야 데이터에서 채널을 고려해 추정한 효과(95% 신뢰구간)를 보여 준다. 웹페이지에서 바로 동작한다. (측정기를 만드는 코드는 웹페이지에서는 숨겼고 노트북 파일에 있다.)</p>
 </div>
@@ -14511,7 +15015,7 @@ tokens 테이블 저장 완료
 <p>큰 사건이면 제목도 자극적이고 조회수도 높다. Double ML로 단어에 담긴 내용은 통제했지만 사건의 크기나 썸네일처럼 단어에 없는 정보는 통제하지 못했다. (<a href="https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation">상관관계와 인과관계</a>)</p>
 </li>
 <li><p>채널이 분야당 12개뿐이다.</p>
-<p>채널을 독립 단위로 보면 표본이 작아서 검정력이 낮다. -&gt; 유의하지 않은 결과는 "효과가 없다"가 아니라 "있어도 신뢰구간 안쪽"으로 읽어야 한다. 후보 채널 목록도 사람이 골랐다.</p>
+<p>채널을 독립 단위로 보면 표본이 작아서 검정력이 낮다. -&#8288;&gt; 유의하지 않은 결과는 "효과가 없다"가 아니라 "있어도 신뢰구간 안쪽"으로 읽어야 한다. 후보 채널 목록도 사람이 골랐다.</p>
 </li>
 <li><p>여러 분석을 시도했다.</p>
 <p>명세 곡선으로 선택의 영향을 보여 줬지만 시도가 많을수록 우연히 걸리는 결과가 생긴다. 테크의 "2개 이상" 결과는 새 데이터로 다시 확인해야 할 탐색적 발견이다.</p>
@@ -14552,16 +15056,16 @@ tokens 테이블 저장 완료
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="10.-%EB%A7%88%EC%B9%98%EB%A9%B0">10. 마치며<a class="anchor-link" href="#10.-%EB%A7%88%EC%B9%98%EB%A9%B0">¶</a></h2><h3 id="%EC%9D%B4-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-%EB%B0%B0%EC%9A%B4-%EA%B2%83">이 프로젝트에서 배운 것<a class="anchor-link" href="#%EC%9D%B4-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%EC%84%9C-%EB%B0%B0%EC%9A%B4-%EA%B2%83">¶</a></h3><ol>
 <li><p>숫자를 믿기 전에 데이터를 직접 봐야 된다.</p>
-<p>처음 정한 규칙대로 셌으면 뉴스의 어그로 지수가 부풀려질 뻔했다. 괄호 안을 직접 열어 보니 대부분 [뉴스플레이리스트] 같은 이름표였다. 불용어도 처음에 전체에서 뺐더니 갤럭시·아이폰 같은 내용 단어까지 사라졌다. -&gt; 두 번 다 원본 제목을 몇 개 열어 보고 나서야 문제를 알았다.</p>
+<p>처음 정한 규칙대로 셌으면 뉴스의 어그로 지수가 부풀려질 뻔했다. 괄호 안을 직접 열어 보니 대부분 [뉴스플레이리스트] 같은 이름표였다. 불용어도 처음에 전체에서 뺐더니 갤럭시·아이폰 같은 내용 단어까지 사라졌다. -&#8288;&gt; 두 번 다 원본 제목을 몇 개 열어 보고 나서야 문제를 알았다.</p>
 </li>
 <li><p>무엇이 독립인지 먼저 따져야 된다.</p>
-<p>영상 16,391개로 t-검정을 하면 뉴스는 p &lt; 0.001이었다. 하지만 같은 채널 영상끼리 닮았다는 점을 반영하니까 p = 0.14가 됐다. -&gt; 영상이 많다고 정보가 많은 게 아니다. t-검정도 관찰이 서로 독립이라는 가정 위에 있다는 걸 직접 확인했다.</p>
+<p>영상 16,391개로 t-검정을 하면 뉴스는 p &lt; 0.001이었다. 하지만 같은 채널 영상끼리 닮았다는 점을 반영하니까 p = 0.14가 됐다. -&#8288;&gt; 영상이 많다고 정보가 많은 게 아니다. t-검정도 관찰이 서로 독립이라는 가정 위에 있다는 걸 직접 확인했다.</p>
 </li>
 <li><p>잘 맞힌다고 이유를 안 건 아니다.</p>
-<p>ML 모델은 통계에서 효과가 없던 게임·테크·먹방에서도 0.5보다 잘 맞혔다. 입력을 나눠 보니 어그로 기호가 아니라 제목의 내용(어떤 게임, 어떤 기기)으로 맞힌 것이었다. -&gt; 모델이 무엇으로 맞혔는지까지 확인해야 결론을 낼 수 있다.</p>
+<p>ML 모델은 통계에서 효과가 없던 게임·테크·먹방에서도 0.5보다 잘 맞혔다. 입력을 나눠 보니 어그로 기호가 아니라 제목의 내용(어떤 게임, 어떤 기기)으로 맞힌 것이었다. -&#8288;&gt; 모델이 무엇으로 맞혔는지까지 확인해야 결론을 낼 수 있다.</p>
 </li>
 </ol>
-<p>그래서 처음 질문 "어그로 제목은 정말 통할까?"에 대한 답은 이렇다 -&gt; 기호만 붙여서는 통한다고 보기 어렵고, 제목에서 중요한 건 무엇을 다루는지다.</p>
+<p>그래서 처음 질문 "어그로 제목은 정말 통할까?"에 대한 답은 이렇다 -&#8288;&gt; 기호만 붙여서는 통한다고 보기 어렵고, 제목에서 중요한 건 무엇을 다루는지다.</p>
 <h3 id="%EC%88%98%EC%97%85%EC%97%90%EC%84%9C-%EB%B0%B0%EC%9A%B4-%EA%B2%83%EA%B3%BC%EC%9D%98-%EC%97%B0%EA%B2%B0">수업에서 배운 것과의 연결<a class="anchor-link" href="#%EC%88%98%EC%97%85%EC%97%90%EC%84%9C-%EB%B0%B0%EC%9A%B4-%EA%B2%83%EA%B3%BC%EC%9D%98-%EC%97%B0%EA%B2%B0">¶</a></h3><p>이 튜토리얼에서 쓴 방법 대부분은 수업에서 배운 것이다. 어디에 썼는지 정리했다.</p>
 <table>
 <thead>
@@ -14584,8 +15088,8 @@ tokens 테이블 저장 완료
 </tr>
 <tr>
 <td>Lecture 4 Tidy Data·SQL</td>
-<td>SQLite, JOIN, <code>read_sql</code></td>
-<td>2-4 테이블 3개로 저장하고 조인해서 불러오기</td>
+<td>tidy data, SQLite, JOIN, <code>read_sql</code></td>
+<td>2-6 테이블 3개로 저장하고 조인해서 불러오기</td>
 </tr>
 <tr>
 <td>Lecture 5 Git·요약 통계</td>
@@ -14594,8 +15098,8 @@ tokens 테이블 저장 완료
 </tr>
 <tr>
 <td>Lecture 8 가설검정</td>
-<td>t-검정, 카이제곱, p값, 유의수준</td>
-<td>5장 웰치 t-검정, 카이제곱 검정</td>
+<td>가설검정 8단계, t-검정, 카이제곱, 1종 오류</td>
+<td>5장 웰치 t-검정, 카이제곱 검정, 본페로니 보정</td>
 </tr>
 <tr>
 <td>Lecture 9 NLP</td>
@@ -14615,7 +15119,7 @@ tokens 테이블 저장 완료
 <tr>
 <td>과제 2</td>
 <td>연도별 표준화 (<code>groupby</code> + <code>transform</code>)</td>
-<td>2-1 같은 채널·같은 해 기준 상대 조회수</td>
+<td>2-2 같은 채널·같은 해 기준 상대 조회수</td>
 </tr>
 </tbody>
 </table>

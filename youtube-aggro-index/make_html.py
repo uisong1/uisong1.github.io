@@ -107,6 +107,7 @@ exporter = HTMLExporter(config=config, template_name="lab", embed_images=True,
                         exclude_input_prompt=True, exclude_output_prompt=True)
 html, _ = exporter.from_notebook_node(
     nb, resources={"metadata": {"path": os.path.dirname(os.path.abspath(SRC))}})
+html = html.replace("-&gt;", "-&#8288;&gt;")   # 글의 '->'가 줄 끝에서 '-'와 '>'로 갈라지지 않게 (단어 결합자)
 html = html.replace("</head>", HEAD + "</head>", 1).replace("</body>", BODY_END + "</body>", 1)
 with open(OUT, "w", encoding="utf-8") as f:
     f.write(html)
