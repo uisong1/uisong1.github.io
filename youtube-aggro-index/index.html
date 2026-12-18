@@ -7880,7 +7880,7 @@ a.anchor-link {
   /* 첫 화면 플레이어: 어그로 썸네일 + 재생 막대(= 읽은 정도) + 어그로 탐지 */
   .pl { position: relative; border-radius: 16px; overflow: hidden; background: #000; margin: 6px 0 22px;
         box-shadow: 0 30px 80px -30px rgba(255, 84, 104, .35); }
-  .pl-thumb { position: relative; aspect-ratio: 16 / 9; container-type: inline-size; display: flex; flex-direction: column;
+  .pl-thumb { cursor: pointer; position: relative; aspect-ratio: 16 / 9; container-type: inline-size; display: flex; flex-direction: column;
         justify-content: center; padding: 0 7%; gap: .1em;
         background: radial-gradient(110% 90% at 88% 12%, #4a0c12 0%, #17090b 45%, #0b0b0d 75%); }
   .pl-thumb b { font-family: "Black Han Sans", var(--sans); font-weight: 400; line-height: 1.02; letter-spacing: -.01em; word-break: keep-all;
@@ -7890,9 +7890,9 @@ a.anchor-link {
         padding: .02em .32em .08em; transform: rotate(-2.5deg); margin-bottom: .35em; }
   .pl-dur { position: absolute; right: 2.2%; bottom: 13%; background: rgba(0,0,0,.8); color: #fff; font: 600 2.4cqi/1 var(--sans);
         padding: .35em .45em; border-radius: .3em; font-variant-numeric: tabular-nums; }
-  .pl-play { position: absolute; left: 80%; top: 42%; transform: translate(-50%, -50%); width: 13cqi; height: 13cqi; min-width: 56px; min-height: 56px;
+  .pl-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 13cqi; height: 13cqi; min-width: 56px; min-height: 56px;
         border-radius: 50%; border: 0; background: rgba(0,0,0,.55); cursor: pointer; display: grid; place-items: center;
-        backdrop-filter: blur(4px); transition: background .2s, transform .2s; }
+        backdrop-filter: blur(4px); transition: background .2s, transform .2s, opacity .2s; }
   .pl-play::before { content: ""; margin-left: 12%; border-style: solid; border-width: 1.1em 0 1.1em 1.8em; border-color: transparent transparent transparent #fff; font-size: clamp(9px, 1.3cqi, 15px); }
   .pl-play:hover { background: var(--red); transform: translate(-50%, -50%) scale(1.06); }
   .pl-ui { position: absolute; left: 0; right: 0; bottom: 0; padding: 0 2.2% 1.6%; background: linear-gradient(transparent, rgba(0,0,0,.75)); }
@@ -7918,6 +7918,7 @@ a.anchor-link {
   .pl-score { position: absolute; left: 2.2%; top: 4%; font: 800 2.6cqi/1 var(--sans); color: #000; background: #FFE500; padding: .4em .6em;
         border-radius: .35em; opacity: 0; transition: opacity .25s; }
   .pl.xray .pl-score { opacity: 1; }
+  .pl.xray .pl-play { opacity: 0; pointer-events: none; }
   @keyframes stamp { 0% { transform: rotate(-12deg) scale(1.9); opacity: 0; } 60% { transform: rotate(-1deg) scale(.95); opacity: 1; } 100% { transform: rotate(-2.5deg) scale(1); } }
   @keyframes pop { 0% { transform: translateY(.3em) scale(.92); opacity: 0; } 100% { transform: none; opacity: 1; } }
   .pl-tag { animation: stamp .55s cubic-bezier(.2,.8,.2,1) .25s both; }
@@ -15605,7 +15606,6 @@ document.querySelectorAll(".jp-RenderedMarkdown h2").forEach(h => {
         <b class="pl-y"><span class="mk" data-k="자극 단어">충격 실화</span><span class="mk mk-r" data-k="물음표·느낌표">?!</span></b>
         <b class="pl-w">조회수 폭발 <span class="mk mk-r" data-k="이모지">😱</span></b>
         <span class="pl-dur">25:00</span>
-        <button class="pl-play" type="button" aria-label="결론부터 보기"></button>
       </div>
       <div class="pl-ui">
         <div class="pl-bar" aria-hidden="true"><i></i></div>
@@ -15630,7 +15630,9 @@ document.querySelectorAll(".jp-RenderedMarkdown h2").forEach(h => {
   }
 
   const pl = document.getElementById("player");
-  pl.querySelectorAll(".pl-play, .pl-p").forEach(b => b.addEventListener("click", () => document.getElementById("story").scrollIntoView({ behavior: "smooth" })));
+  const toStory = () => document.getElementById("story").scrollIntoView({ behavior: "smooth" });
+  pl.querySelector(".pl-p").addEventListener("click", toStory);
+  pl.querySelector(".pl-thumb").addEventListener("click", e => { if (!pl.classList.contains("xray")) toStory(); });
   const x = pl.querySelector(".pl-x");
   x.addEventListener("click", () => { const on = x.getAttribute("aria-pressed") !== "true";
     x.setAttribute("aria-pressed", String(on)); pl.classList.toggle("xray", on); });
