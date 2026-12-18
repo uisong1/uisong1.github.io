@@ -53,6 +53,10 @@ HEAD = f"""
   .jp-RenderedHTMLCommon details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: .7em 1.1em; margin: 1.4em 0; }
   .jp-RenderedHTMLCommon details summary { cursor: pointer; color: var(--ink); }
   .jp-RenderedHTMLCommon code { background: var(--panel-2); color: var(--ink); border-radius: 4px; padding: .1em .35em; }
+  /* 글 속 코드 블록 (설치 명령, 폴더 구조): 상자 하나로, 줄마다 배경이 생기지 않게 */
+  .jp-RenderedHTMLCommon pre { background: var(--panel) !important; border: 1px solid var(--line); border-radius: 10px;
+    padding: .85em 1.05em !important; margin: .9em 0 1.3em !important; overflow-x: auto; white-space: pre !important; font-size: 13.5px; line-height: 1.6; }
+  .jp-RenderedHTMLCommon pre code { white-space: inherit !important; background: transparent !important; padding: 0 !important; color: var(--ink); font-size: inherit; }
   .jp-RenderedHTMLCommon hr { border-color: var(--line); }
   .jp-RenderedHTMLCommon img, .jp-RenderedImage img { max-width: 100%; height: auto; }
 
@@ -63,6 +67,10 @@ HEAD = f"""
   .jp-RenderedHTMLCommon thead th, .jp-RenderedHTMLCommon tr th { color: var(--muted); font-weight: 600; }
   .jp-RenderedHTMLCommon tr { background: transparent !important; }
   .jp-RenderedHTMLCommon tbody tr:hover td { background: var(--panel) !important; }
+  /* 맨 앞 핵심 결과 요약 표: 질문은 진하게, '몇 장' 칸은 줄바꿈 없이 */
+  .jp-RenderedHTMLCommon table:has(a.sum-go) td { word-break: keep-all; overflow-wrap: break-word; }
+  .jp-RenderedHTMLCommon table:has(a.sum-go) td:first-child { color: var(--ink); font-weight: 600; min-width: 9.5em; }
+  .jp-RenderedHTMLCommon table:has(a.sum-go) th:last-child, .jp-RenderedHTMLCommon table:has(a.sum-go) td:last-child { white-space: nowrap; }
 
   /* 출력 */
   .jp-OutputArea-output { overflow-x: auto; }
@@ -211,6 +219,16 @@ HEAD = f"""
     .jp-RenderedHTMLCommon { font-size: 16px; }
     .jp-RenderedHTMLCommon h2 { font-size: 1.6em; }
     .jp-RenderedHTMLCommon table { font-size: 13px; }
+    /* 요약 표는 좁은 화면에서 한 줄씩 카드처럼: 질문 -> 답 -> 몇 장 */
+    .jp-RenderedHTMLCommon table:has(a.sum-go) { font-size: 14.5px; }
+    .jp-RenderedHTMLCommon table:has(a.sum-go) thead { display: none; }
+    .jp-RenderedHTMLCommon table:has(a.sum-go) tbody, .jp-RenderedHTMLCommon table:has(a.sum-go) tr,
+    .jp-RenderedHTMLCommon table:has(a.sum-go) td { display: block; }
+    .jp-RenderedHTMLCommon table:has(a.sum-go) tr { padding: .8em 0; border-bottom: 1px solid var(--line); }
+    .jp-RenderedHTMLCommon table:has(a.sum-go) td { border: 0; padding: .15em 0; text-align: left !important; min-width: 0; }
+    .jp-RenderedHTMLCommon table:has(a.sum-go) td:first-child { margin-bottom: .2em; }
+    .jp-RenderedHTMLCommon table:has(a.sum-go) td:last-child { font-size: 13px; color: var(--muted); }
+    .jp-RenderedHTMLCommon table:has(a.sum-go) td:last-child::before { content: "자세히: "; }
     .jp-InputArea-editor pre { font-size: 11.5px; }
     .story-sticky { top: 6vh; height: 50vh; }
     .step-card { font-size: 16px; }

@@ -7841,6 +7841,10 @@ a.anchor-link {
   .jp-RenderedHTMLCommon details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: .7em 1.1em; margin: 1.4em 0; }
   .jp-RenderedHTMLCommon details summary { cursor: pointer; color: var(--ink); }
   .jp-RenderedHTMLCommon code { background: var(--panel-2); color: var(--ink); border-radius: 4px; padding: .1em .35em; }
+  /* 글 속 코드 블록 (설치 명령, 폴더 구조): 상자 하나로, 줄마다 배경이 생기지 않게 */
+  .jp-RenderedHTMLCommon pre { background: var(--panel) !important; border: 1px solid var(--line); border-radius: 10px;
+    padding: .85em 1.05em !important; margin: .9em 0 1.3em !important; overflow-x: auto; white-space: pre !important; font-size: 13.5px; line-height: 1.6; }
+  .jp-RenderedHTMLCommon pre code { white-space: inherit !important; background: transparent !important; padding: 0 !important; color: var(--ink); font-size: inherit; }
   .jp-RenderedHTMLCommon hr { border-color: var(--line); }
   .jp-RenderedHTMLCommon img, .jp-RenderedImage img { max-width: 100%; height: auto; }
 
@@ -7851,6 +7855,10 @@ a.anchor-link {
   .jp-RenderedHTMLCommon thead th, .jp-RenderedHTMLCommon tr th { color: var(--muted); font-weight: 600; }
   .jp-RenderedHTMLCommon tr { background: transparent !important; }
   .jp-RenderedHTMLCommon tbody tr:hover td { background: var(--panel) !important; }
+  /* 맨 앞 핵심 결과 요약 표: 질문은 진하게, '몇 장' 칸은 줄바꿈 없이 */
+  .jp-RenderedHTMLCommon table:has(a.sum-go) td { word-break: keep-all; overflow-wrap: break-word; }
+  .jp-RenderedHTMLCommon table:has(a.sum-go) td:first-child { color: var(--ink); font-weight: 600; min-width: 9.5em; }
+  .jp-RenderedHTMLCommon table:has(a.sum-go) th:last-child, .jp-RenderedHTMLCommon table:has(a.sum-go) td:last-child { white-space: nowrap; }
 
   /* 출력 */
   .jp-OutputArea-output { overflow-x: auto; }
@@ -7999,6 +8007,16 @@ a.anchor-link {
     .jp-RenderedHTMLCommon { font-size: 16px; }
     .jp-RenderedHTMLCommon h2 { font-size: 1.6em; }
     .jp-RenderedHTMLCommon table { font-size: 13px; }
+    /* 요약 표는 좁은 화면에서 한 줄씩 카드처럼: 질문 -> 답 -> 몇 장 */
+    .jp-RenderedHTMLCommon table:has(a.sum-go) { font-size: 14.5px; }
+    .jp-RenderedHTMLCommon table:has(a.sum-go) thead { display: none; }
+    .jp-RenderedHTMLCommon table:has(a.sum-go) tbody, .jp-RenderedHTMLCommon table:has(a.sum-go) tr,
+    .jp-RenderedHTMLCommon table:has(a.sum-go) td { display: block; }
+    .jp-RenderedHTMLCommon table:has(a.sum-go) tr { padding: .8em 0; border-bottom: 1px solid var(--line); }
+    .jp-RenderedHTMLCommon table:has(a.sum-go) td { border: 0; padding: .15em 0; text-align: left !important; min-width: 0; }
+    .jp-RenderedHTMLCommon table:has(a.sum-go) td:first-child { margin-bottom: .2em; }
+    .jp-RenderedHTMLCommon table:has(a.sum-go) td:last-child { font-size: 13px; color: var(--muted); }
+    .jp-RenderedHTMLCommon table:has(a.sum-go) td:last-child::before { content: "자세히: "; }
     .jp-InputArea-editor pre { font-size: 11.5px; }
     .story-sticky { top: 6vh; height: 50vh; }
     .step-card { font-size: 16px; }
@@ -8034,6 +8052,54 @@ a.anchor-link {
   </div>
 </section>
 
+<p><strong>핵심 결과 요약</strong></p>
+<p>결과부터 보고 싶으면 이 표만 봐도 된다. 근거는 오른쪽 장에 있다.</p>
+<table>
+<thead>
+<tr>
+<th>질문</th>
+<th>답</th>
+<th>자세히</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>어그로 표현은 얼마나 쓰이나?</td>
+<td>먹방·테크는 제목당 평균 약 1개, 게임·뉴스는 약 0.5~0.6개다. 2023~2026년 사이 변화는 0.1도 안 된다 -&#8288;&gt; "어그로가 해마다 심해진다"는 말과 맞지 않는다.</td>
+<td><a class="sum-go" href="#4.-EDA:-%EC%96%B4%EA%B7%B8%EB%A1%9C%EB%8A%94-%EC%96%BC%EB%A7%88%EB%82%98,-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%93%B0%EC%9D%B4%EB%82%98-(RQ1)"></a>4장</td>
+</tr>
+<tr>
+<td>제목의 [괄호]는 다 어그로인가?</td>
+<td>아니다. 안에 든 건 대부분 [뉴스플레이리스트] 같은 이름표였다. 괄호를 전부 세면 제목의 26.8%가 어그로가 되지만, 단독·속보 같은 낚시 괄호만 세면 0.7%다.</td>
+<td><a class="sum-go" href="#2-5.-%EC%A0%9C%EB%AA%A9%EC%97%90%EC%84%9C-%EC%96%B4%EA%B7%B8%EB%A1%9C-%ED%8A%B9%EC%A7%95-%EB%BD%91%EA%B8%B0"></a>2-5</td>
+</tr>
+<tr>
+<td>어그로 제목은 평소보다 잘 되나?</td>
+<td>영상을 하나하나 따로 세면 뉴스만 1.19배다 (p &lt; 0.001). 게임·테크·먹방은 차이가 없다.</td>
+<td><a class="sum-go" href="#5.-%EA%B0%80%EC%84%A4%EA%B2%80%EC%A0%95:-%EC%96%B4%EA%B7%B8%EB%A1%9C-%EC%A0%9C%EB%AA%A9%EC%9D%80-%ED%8F%89%EC%86%8C%EB%B3%B4%EB%8B%A4-%EC%9E%98-%EB%90%98%EB%82%98?-(RQ2)"></a>5장</td>
+</tr>
+<tr>
+<td>그 1.19배는 믿을 만한가?</td>
+<td>확실하다고 보기 어렵다. 같은 채널 영상끼리 닮은 점을 고려하면 95% 신뢰구간이 −7% ~ +60%로 0을 포함한다. 효과는 채널A의 [속보] 모음 영상처럼 몇몇 채널의 형식에서 나왔다.</td>
+<td><a class="sum-go" href="#5.-%EA%B0%80%EC%84%A4%EA%B2%80%EC%A0%95:-%EC%96%B4%EA%B7%B8%EB%A1%9C-%EC%A0%9C%EB%AA%A9%EC%9D%80-%ED%8F%89%EC%86%8C%EB%B3%B4%EB%8B%A4-%EC%9E%98-%EB%90%98%EB%82%98?-(RQ2)"></a>5장</td>
+</tr>
+<tr>
+<td>어그로를 여러 개 겹치면?</td>
+<td>테크에서는 2개 이상 겹친 제목이 같은 채널의 다른 제목보다 약 7% 덜 됐다. 다만 여러 정의를 시도해서 찾은 탐색적 결과다.</td>
+<td><a class="sum-go" href="#5.-%EA%B0%80%EC%84%A4%EA%B2%80%EC%A0%95:-%EC%96%B4%EA%B7%B8%EB%A1%9C-%EC%A0%9C%EB%AA%A9%EC%9D%80-%ED%8F%89%EC%86%8C%EB%B3%B4%EB%8B%A4-%EC%9E%98-%EB%90%98%EB%82%98?-(RQ2)"></a>5장</td>
+</tr>
+<tr>
+<td>제목만 보고 잘 될 영상을 맞힐 수 있나?</td>
+<td>조금 맞힌다 (시간으로 나눈 시험에서 AUC 0.56~0.66). 그런데 모델은 어그로 기호가 아니라 제목의 내용(어떤 게임, 어떤 기기)으로 맞혔다.</td>
+<td><a class="sum-go" href="#6.-%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D:-%EC%A0%9C%EB%AA%A9%EB%A7%8C-%EB%B3%B4%EA%B3%A0-%EB%A7%9E%ED%9E%90-%EC%88%98-%EC%9E%88%EB%82%98?-(RQ3)"></a>6장</td>
+</tr>
+<tr>
+<td>제목은 조회수를 얼마나 설명하나?</td>
+<td>많아야 8%다 (뉴스). 나머지 90% 이상은 썸네일, 주제, 타이밍처럼 제목 밖에 있다.</td>
+<td><a class="sum-go" href="#6.-%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D:-%EC%A0%9C%EB%AA%A9%EB%A7%8C-%EB%B3%B4%EA%B3%A0-%EB%A7%9E%ED%9E%90-%EC%88%98-%EC%9E%88%EB%82%98?-(RQ3)"></a>6장</td>
+</tr>
+</tbody>
+</table>
 <p><strong>이 튜토리얼에서 하는 것</strong></p>
 <ul>
 <li>공개 API로 데이터를 모으고 SQLite에 저장 (YouTube Data API, pandas, SQLite)</li>
@@ -8047,7 +8113,7 @@ a.anchor-link {
 <p>읽는 데 약 25분 걸린다. 코드를 건너뛰고 글과 그림만 읽어도 흐름은 따라갈 수 있게 썼다.</p>
 <p><strong>목차</strong></p>
 <ol start="0">
-<li>왜 이 주제인가, 연구 질문, 준비</li>
+<li>왜 이 주제인가, 연구 질문, 준비 (파일 받기, 실행 방법)</li>
 <li>데이터 소스: YouTube Data API</li>
 <li>정리와 저장: 상대 조회수, 어그로 지수, SQLite</li>
 <li>한국어 제목을 단어로 나누기</li>
@@ -8137,7 +8203,29 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="0.-%EC%A4%80%EB%B9%84">0. 준비<a class="anchor-link" href="#0.-%EC%A4%80%EB%B9%84">¶</a></h2><p><strong>패키지 설치</strong></p>
+<h2 id="0.-%EC%A4%80%EB%B9%84">0. 준비<a class="anchor-link" href="#0.-%EC%A4%80%EB%B9%84">¶</a></h2><p><strong>파일 받기</strong></p>
+<ul>
+<li>노트북 : <a href="https://github.com/uisong1/uisong1.github.io/blob/main/youtube-aggro-index/tutorial.ipynb">tutorial.ipynb</a> (이 웹페이지와 같은 내용)</li>
+<li>패키지 목록 : <a href="https://github.com/uisong1/uisong1.github.io/blob/main/youtube-aggro-index/requirements.txt">requirements.txt</a></li>
+<li>웹페이지를 만드는 코드 (선택) : <a href="https://github.com/uisong1/uisong1.github.io/blob/main/youtube-aggro-index/make_html.py">make_html.py</a> -&#8288;&gt; 노트북을 이 페이지처럼 바꾼다.</li>
+<li>전체 폴더 : <a href="https://github.com/uisong1/uisong1.github.io/tree/main/youtube-aggro-index">GitHub 저장소</a></li>
+</ul>
+<p><strong>폴더 구조</strong></p>
+<p>노트북은 <code>data/</code>, <code>figures/</code>를 상대 경로로 읽고 쓴다. 그래서 노트북이 있는 폴더에서 실행해야 된다.</p>
+<pre><code>youtube-aggro-index/
+├── tutorial.ipynb     # 이 노트북
+├── requirements.txt   # 필요한 패키지 목록
+├── make_html.py       # 노트북을 웹페이지로 바꾸는 코드 (선택)
+├── index.html         # 지금 보고 있는 웹페이지
+├── .env               # 직접 만든다: API 키 (GitHub에 올리지 않음)
+├── data/              # 실행하면 생긴다: 수집한 CSV, youtube.sqlite
+└── figures/           # 실행하면 생긴다: 그림 7과 첫 화면 그래프 데이터
+</code></pre>
+<p><strong>패키지 설치</strong></p>
+<p>이 페이지는 Python 3.13으로 실행했다. 패키지 버전은 아래 '재현용' 셀의 출력에 있다.</p>
+<pre><code>pip install -r requirements.txt
+</code></pre>
+<p>파일 없이 바로 설치하려면 아래 한 줄을 써도 된다.</p>
 <pre><code>pip install pandas numpy matplotlib seaborn scipy statsmodels scikit-learn requests python-dotenv kiwipiepy
 </code></pre>
 <p><strong>YouTube Data API 키 발급</strong> (직접 해야 하는 단계, 무료)</p>
@@ -8152,6 +8240,22 @@ a.anchor-link {
 <p><strong>API는 한 번만 부른다</strong></p>
 <p>검색 결과와 수집한 영상은 <code>data/</code> 폴더에 CSV로 저장하고, 파일이 있으면 API를 다시 부르지 않게 짰다. -&#8288;&gt; 수집이 끝난 뒤에는 Restart -&#8288;&gt; Run All을 해도 같은 결과가 나온다.</p>
 <p>(이 페이지에는 코드, 집계 결과, 그래프만 올렸다. API 키와 수집한 원본 데이터(<code>data/</code>)는 보안과 YouTube API 정책 때문에 공개하지 않는다.)</p>
+<p><strong>실행 순서와 걸리는 시간</strong></p>
+<ol>
+<li>패키지를 설치하고 <code>.env</code>를 만든다.</li>
+<li>노트북을 열고 Restart Kernel and Run All Cells를 누른다. 셀은 위에서부터 차례로 돌아야 된다 -&#8288;&gt; 뒤의 셀이 앞에서 만든 <code>videos</code> 같은 변수를 쓰기 때문이다.</li>
+<li>처음 실행하면 1장에서 API로 수집한다. 검색 65번(× 100유닛 = 6,500유닛)과 업로드 목록 약 4,800번 호출 때문에 1만 2천 유닛 이상이 든다. 하루 할당량은 10,000유닛이다 -&#8288;&gt; 최소 이틀에 나눠 받아야 된다. 할당량이 끝나면 수집 셀이 "오늘 할당량을 다 썼다"를 출력하고 멈춘다. 다음 날 그 셀부터 다시 실행하면 받은 채널은 건너뛰고 이어서 받는다.</li>
+<li>수집이 끝난 뒤에는 API를 부르지 않는다. 전체 실행은 약 4분이다 (이 페이지를 만든 환경 기준). 가장 오래 걸리는 셀은 5장 Double ML(약 1분 45초)과 6장 R²(약 45초)다.</li>
+</ol>
+<p><strong>새로 모으면 숫자가 조금 달라진다</strong></p>
+<p>채널 검사(최근 30일 안에 업로드 등)와 "14일 미만 영상 제외"는 실행한 날을 기준으로 한다. 조회수도 계속 바뀐다. 뉴스는 업로드 목록을 최근 20,000개까지만 받을 수 있어서 기간도 달라진다 (2-4). -&#8288;&gt; 새로 모으면 이 페이지와 숫자가 조금 다르게 나온다. 같은 숫자를 보려면 같은 <code>data/</code>가 필요한데, 위에서 말한 대로 공개하지 않는다.</p>
+<p><strong>자주 생기는 문제</strong></p>
+<ul>
+<li>0장 첫 셀에서 <code>StopIteration</code> 에러 : 한글 글꼴(AppleGothic, 맑은 고딕, 나눔고딕, Noto Sans CJK KR)이 하나도 없다는 뜻이다. 맥·윈도우에는 기본으로 있다. 리눅스나 Colab에서는 <code>apt-get install fonts-nanum</code>으로 나눔고딕을 설치하고 커널을 다시 시작한다. 그래도 안 되면 matplotlib 글꼴 캐시(<code>~/.cache/matplotlib</code>)를 지우고 다시 시작한다.</li>
+<li>첫 API 호출에서 <code>HTTPError</code> : 키를 못 읽었거나 키가 틀렸다. <code>.env</code>가 노트북과 같은 폴더에 있는지, <code>print(API_KEY is not None)</code>이 <code>True</code>인지 확인한다. 키를 만든 프로젝트에서 YouTube Data API v3를 사용 설정했는지도 확인한다.</li>
+<li>"오늘 할당량을 다 썼다"가 출력됨 : 에러가 아니다. 할당량은 미국 태평양 시간 자정(한국 시간 오후 4~5시)에 다시 채워진다 -&#8288;&gt; 그 뒤에 같은 셀을 다시 실행한다.</li>
+<li><code>FileNotFoundError: data/...</code> : 수집 셀을 건너뛰었거나 노트북을 다른 폴더에서 열었다. 노트북이 있는 폴더에서 처음부터 실행한다.</li>
+</ul>
 </div>
 </div>
 </div>
